@@ -9,6 +9,7 @@
         <input type="email" name="email" id="bd-email" autocomplete="email" placeholder="you@example.com" required>
         <button type="submit">Subscribe</button>
       </div>
+      <p class="signup-note">Your email is never shared. <a href="{{ '/privacy/' | relative_url }}">Privacy policy</a></p>
     </form>
     {%- else %}
     <p><a class="button" href="{{ site.linkedin }}">Follow Brian on LinkedIn</a></p>
