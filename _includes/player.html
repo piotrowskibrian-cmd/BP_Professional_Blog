@@ -46,11 +46,13 @@
       title.textContent = b.dataset.title; title.href = b.dataset.url;
       guest.textContent = b.dataset.guest ? 'with ' + b.dataset.guest : '';
       bar.hidden = false; document.body.classList.add('has-player');
+      if (window.track) track('podcast_play', { episode_title: b.dataset.title, guest: b.dataset.guest || '', player: 'site' });
     });
   });
   toggle.addEventListener('click', function () { audio.paused ? audio.play() : audio.pause(); });
   closeBtn.addEventListener('click', function () { audio.pause(); bar.hidden = true; document.body.classList.remove('has-player'); active = null; sync(); });
   audio.addEventListener('play', sync); audio.addEventListener('pause', sync); audio.addEventListener('ended', sync);
+  audio.addEventListener('ended', function () { if (window.track && active) track('podcast_complete', { episode_title: active.dataset.title, guest: active.dataset.guest || '' }); });
   audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(audio.duration); });
   audio.addEventListener('timeupdate', function () {
     cur.textContent = fmt(audio.currentTime);

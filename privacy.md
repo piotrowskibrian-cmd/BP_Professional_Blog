@@ -1,10 +1,10 @@
 ---
 title: Privacy policy
 permalink: /privacy/
-description: How brianpiotrowski.com handles your information. No cookies, no analytics, no tracking.
+description: How brianpiotrowski.com handles your information, including what analytics it uses.
 ---
 
-*Last updated November 27, 2026*
+*Last updated November 30, 2026*
 
 This site is the personal blog and podcast home of Brian Piotrowski. I keep it simple, and that includes how I handle your information.
 
@@ -13,13 +13,22 @@ This site is the personal blog and podcast home of Brian Piotrowski. I keep it s
 - **Your email address, if you subscribe to the newsletter.** Sign-ups are handled by [Buttondown](https://buttondown.com/legal/privacy), which stores your address and sends the newsletter for me. Buttondown's own privacy policy explains how it handles subscriber data.
 - **Anything you send me directly,** like an email.
 
+## Analytics
+
+I use **Google Analytics** to see which posts and episodes people read and listen to, so I can make more of what's useful. It uses cookies to count visits and records things like the pages you view, roughly where you are (city or region), your type of device and how you found the site. It also counts podcast plays, clicks to listening apps and newsletter sign-ups. It doesn't tell me who you are, and Google Analytics doesn't store your IP address.
+
+- **Advertising features are turned off,** so this data isn't used for ads or shared for ad targeting.
+- **If you're in the EU, the UK or Switzerland,** no analytics cookies are set on your device.
+- **To opt out anywhere,** block cookies in your browser or install [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+
 ## What I don't do
 
-- This site doesn't use cookies, analytics, advertising or tracking pixels.
+- This site doesn't use advertising or tracking pixels.
 - I don't sell, rent or share your information with anyone.
 
 ## Services that help run this site
 
+- **Google Analytics** measures visits, as described above.
 - **GitHub Pages** hosts the site. Like most web hosts, GitHub logs visitors' IP addresses for security purposes.
 - **Riverside** hosts the podcast. When you play an episode or see its cover art, your browser loads it from Riverside, which may count plays.
 - Links to other sites, like LinkedIn, Spotify or Apple Podcasts, are covered by those sites' own policies.
