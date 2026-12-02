@@ -1,0 +1,69 @@
+---
+layout: default
+body_class: desk guide-body
+---
+<article class="sheet guide">
+  <header class="guide-hero">
+    <div class="guide-mark">{% include logo-mark.html %}</div>
+    <p class="guide-eyebrow">The Offer Letter · Free guide</p>
+    <h1 class="guide-title">{{ page.title }}</h1>
+    <p class="guide-lede">{{ page.description }}</p>
+    <p class="guide-meta">By <a href="{{ '/about/' | relative_url }}" rel="author">Brian Piotrowski</a>, host of <em>Candidate Spotlight</em> · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</p>
+    <p class="guide-actions">
+      <button class="button button-light" type="button" onclick="window.print()">Save as PDF</button>
+      {% if page.companion_url %}<a class="button button-light" href="{{ page.companion_url | relative_url }}">{{ page.companion_title }}</a>{% endif %}
+    </p>
+  </header>
+
+  <nav class="guide-toc" aria-label="In this guide">
+    <p class="guide-toc-label">In this guide</p>
+    <ol id="guide-toc-list"></ol>
+  </nav>
+
+  <div class="prose guide-prose">
+    {{ content }}
+  </div>
+
+  <footer class="guide-foot">
+    <p class="guide-foot-title">From The Offer Letter</p>
+    <p>{{ page.title }} is from Brian Piotrowski, a Talent Acquisition leader with 15+ years of hiring experience and host of <em>The Offer Letter – Candidate Spotlight</em> podcast.</p>
+    <p class="guide-foot-actions">
+      <a class="button" href="{{ '/podcast/' | relative_url }}">Listen to Candidate Spotlight</a>
+      <a class="button" href="mailto:{{ site.podcast.guest_email }}?subject=Candidate%20Spotlight%20guest">Be a guest on the show</a>
+    </p>
+    <p class="guide-print-only">brianpiotrowski.com{{ page.url }}</p>
+  </footer>
+</article>
+<script>
+(function () {
+  // Table of contents from the section headings.
+  var list = document.getElementById('guide-toc-list');
+  document.querySelectorAll('.guide-prose h2').forEach(function (h) {
+    if (!h.id) return;
+    var li = document.createElement('li'), a = document.createElement('a');
+    a.href = '#' + h.id; a.textContent = h.textContent; li.appendChild(a); list.appendChild(li);
+  });
+
+  // Every code block in a guide is an AI prompt: label it and add a Copy button.
+  document.querySelectorAll('.guide-prose pre').forEach(function (pre) {
+    var wrap = pre.closest('.highlighter-rouge') || pre;
+    var box = document.createElement('div'); box.className = 'prompt-box';
+    var bar = document.createElement('div'); bar.className = 'prompt-bar';
+    var label = document.createElement('span'); label.className = 'prompt-label';
+    var prev = wrap.previousElementSibling;
+    var name = prev && /^AI prompt:/i.test(prev.textContent.trim()) ? prev.textContent.trim() : 'AI prompt';
+    if (prev && name !== 'AI prompt') prev.remove();
+    label.textContent = name;
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'copy-btn'; btn.textContent = 'Copy prompt';
+    btn.addEventListener('click', function () {
+      var text = pre.innerText.trim();
+      (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
+        btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy prompt'; }, 1800);
+        if (window.track) track('guide_prompt_copy', { prompt: name, page_path: location.pathname });
+      }, function () { btn.textContent = 'Select the text to copy'; });
+    });
+    bar.appendChild(label); bar.appendChild(btn);
+    wrap.parentNode.insertBefore(box, wrap); box.appendChild(bar); box.appendChild(wrap);
+  });
+})();
+</script>
