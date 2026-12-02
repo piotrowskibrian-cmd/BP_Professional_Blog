@@ -44,6 +44,9 @@ body_class: desk guide-body
     a.href = '#' + h.id; a.textContent = h.textContent; li.appendChild(a); list.appendChild(li);
   });
 
+  // Let readers tick the checklists.
+  document.querySelectorAll('.task-list-item-checkbox').forEach(function (c) { c.disabled = false; });
+
   // Every code block in a guide is an AI prompt: label it and add a Copy button.
   document.querySelectorAll('.guide-prose pre').forEach(function (pre) {
     var wrap = pre.closest('.highlighter-rouge') || pre;
