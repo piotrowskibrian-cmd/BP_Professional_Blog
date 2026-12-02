@@ -530,3 +530,25 @@ body.home .signup { margin-top: 64px; }
   .guide-print-only { display: block; font-weight: 700; color: var(--ink); margin: 10px 0 0; }
   a { color: var(--ink); text-decoration: none; }
 }
+
+/* ---------- Guide library (/guides/) ---------- */
+.guide-eyebrow a { color: inherit; text-underline-offset: 4px; }
+.guides-library { padding-bottom: 24px; }
+.library-head { padding: 8px 0 8px; }
+.library-head .guide-eyebrow { color: var(--ink); margin-top: 56px; }
+.library-head .page-title { margin-top: 0; }
+.library-group { padding: 28px 0 8px; border-top: 1px solid var(--hairline); margin-top: 24px; }
+.library-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; margin-bottom: 18px; }
+.library-group-head .section-title { margin: 0; }
+.library-blurb { color: var(--muted); margin: 0; }
+.library-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.library-card { display: flex; flex-direction: column; gap: 10px; padding: 28px 28px 24px; text-decoration: none; color: var(--text); border-top: 5px solid var(--ink); transition: transform .12s ease; }
+.library-card:hover { color: var(--text); transform: translateY(-2px); border-color: var(--ink); }
+.library-card-mark .logo-mark { width: 30px; height: 36px; }
+.library-card-title { font-family: var(--serif); font-size: 1.75rem; font-weight: 600; line-height: 1.1; }
+.library-card-summary { color: var(--muted); font-size: 15.5px; }
+.library-card-meta { margin-top: auto; padding-top: 6px; font-weight: 700; font-size: 14.5px; color: var(--ink); }
+.library-card:hover .library-card-meta { text-decoration: underline; text-underline-offset: 3px; }
+.library-soon { color: var(--muted); font-style: italic; margin: 0 0 8px; }
+.library-foot { margin-top: 48px; }
+@media (prefers-reduced-motion: reduce) { .library-card { transition: none; } }

@@ -1,0 +1,42 @@
+---
+title: Guides
+permalink: /guides/
+sitemap: false
+unlisted: true
+body_class: desk
+description: Free, practical guides from Brian Piotrowski for job seekers, hiring managers, and recruiters, with AI prompts you can copy.
+---
+<section class="wrap guides-library">
+  <header class="library-head">
+    <p class="guide-eyebrow">The Offer Letter · Free guides</p>
+    <h1 class="page-title">Guides</h1>
+    <p class="section-lede">Practical, step-by-step playbooks from 15+ years in talent acquisition. Each one comes with AI prompts you can copy and use today.</p>
+  </header>
+
+  {% for group in site.data.guides %}
+  <section class="library-group" id="{{ group.key }}" aria-labelledby="{{ group.key }}-title">
+    <div class="library-group-head">
+      <h2 class="section-title" id="{{ group.key }}-title">For {{ group.audience | downcase }}</h2>
+      <p class="library-blurb">{{ group.blurb }}</p>
+    </div>
+    {% if group.guides.size > 0 %}
+    <div class="library-grid">
+      {% for g in group.guides %}
+      <a class="sheet library-card" href="{{ g.url | relative_url }}">
+        <span class="library-card-mark">{% include logo-mark.html %}</span>
+        <span class="library-card-title">{{ g.title }}</span>
+        <span class="library-card-summary">{{ g.summary }}</span>
+        <span class="library-card-meta">{% if g.prompts %}{{ g.prompts }} AI prompts · {% endif %}Read the guide →</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="library-soon">More coming soon.</p>
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <aside class="library-foot">
+    {% include signup.html %}
+  </aside>
+</section>
