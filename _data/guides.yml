@@ -13,6 +13,10 @@
       summary: Get in front of the right people on LinkedIn, at events, and through local groups, even if you hate networking.
       prompts: 11
       extra: Free Excel tracker
+    - title: LinkedIn Guide
+      url: /guides/linkedin/
+      summary: Audit and fix your LinkedIn profile with AI, using a recruiter's own profile as the before-and-after.
+      prompts: 7
     - title: Resume Prep Guide
       url: /guides/resume/
       summary: Build a resume that gets the interview, from results-driven bullets to tailoring, red flags, and LinkedIn.
