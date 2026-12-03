@@ -26,7 +26,7 @@ description: Free, practical guides from Brian Piotrowski for job seekers, hirin
         <span class="library-card-mark">{% include logo-mark.html %}</span>
         <span class="library-card-title">{{ g.title }}</span>
         <span class="library-card-summary">{{ g.summary }}</span>
-        <span class="library-card-meta">{% if g.prompts %}{{ g.prompts }} AI prompts · {% endif %}Read the guide →</span>
+        <span class="library-card-meta">{% if g.prompts %}{{ g.prompts }} AI prompts · {% endif %}{% if g.extra %}{{ g.extra }} · {% endif %}Read the guide →</span>
       </a>
       {% endfor %}
     </div>

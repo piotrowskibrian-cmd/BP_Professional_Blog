@@ -4,14 +4,23 @@
   key: job-seekers
   blurb: Get noticed, get the interview, and land the offer.
   guides:
-    - title: Interview Guide
-      url: /guides/interview/
-      summary: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer.
-      prompts: 10
+    - title: Job Search Guide
+      url: /guides/job-search/
+      summary: Find the right openings, use AI and job sites the smart way, and apply so you actually reach a person.
+      prompts: 6
+    - title: Networking Guide
+      url: /guides/networking/
+      summary: Get in front of the right people on LinkedIn, at events, and through local groups, even if you hate networking.
+      prompts: 11
+      extra: Free Excel tracker
     - title: Resume Prep Guide
       url: /guides/resume/
       summary: Build a resume that gets the interview, from results-driven bullets to tailoring, red flags, and LinkedIn.
       prompts: 6
+    - title: Interview Guide
+      url: /guides/interview/
+      summary: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer.
+      prompts: 10
 - audience: Hiring managers
   key: hiring-managers
   blurb: Hire better, faster, and with fewer surprises.
