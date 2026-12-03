@@ -14,21 +14,96 @@ companion_title: Resume Prep Guide
 
 The candidates who get offers aren't always the most qualified. They're the most prepared. This guide is the prep I'd walk you through if we sat down together before your next interview.
 
-It's the same playbook I share with Candidate Spotlight guests, and it works for anyone with an interview on the calendar. Each step has an AI prompt you can copy, fill in, and paste into Claude, ChatGPT, Gemini, or whatever tool you already use. The big one is Step 5: you'll turn on voice mode and let AI run a realistic mock interview, out loud, with the actual job description and the people you'll be meeting. Then you'll have it catch your red flags before a real interviewer does.
+It's the same playbook I share with Candidate Spotlight guests, and it works whether you have an interview on the calendar or are just getting ready for one. Each step has an AI prompt you can copy, fill in, and paste into Claude, ChatGPT, Gemini, or whatever tool you already use. The big one is Step 5: you'll turn on voice mode and let AI run a realistic mock interview, out loud, with the actual job description and the people you'll be meeting. Then you'll have it catch your red flags before a real interviewer does.
 
 Anywhere you see **[BRACKETS]** in a prompt, replace it with your own information.
 
 | When | What to do | Step |
 | --- | --- | --- |
-| 5–7 days before | Decode the job description and research the company and the people | 1, 2 |
-| 4–6 days before | Pull your numbers and build your story bank | 3, 4 |
-| 1–3 days before | Run at least two out-loud mock interviews and a red-flag review | 5 |
-| Day before | Finalize your questions and run the checklist | 6, 7 |
+| Before you have an interview | Pull your numbers and build your story bank. Keep both current while you're in the market. | 1, 2 |
+| As soon as it's scheduled | Decode the job description and start researching the company | 3, 4 |
+| 2–3 days before | Research the people you're meeting, then run at least two out-loud mock interviews and a red-flag review | 4, 5 |
+| Day before | Check for new company news, finalize your questions, and run the checklist | 6, 7 |
 | Within 24 hours after | Send your thank-you notes | 8 |
+
+Your stories and numbers are the foundation. Build them once and keep them current, so every interview starts from prep you've already done. If you're actively in the market, you should be interviewing often enough that your stories stay sharp. Research the company and the people closer to the interview, so it's fresh when you walk in.
 
 Short on time? Do Steps 1, 3, and 5. Knowing your numbers and practicing out loud matter more than anything else in this guide.
 
-## Step 1: Decode the job description
+## Step 1: Know your numbers
+
+The strongest candidates answer with data. "I improved the process" is forgettable. "I cut our approval time from 10 days to 4" gets written down. Start here, before you have an interview on the calendar: pull together a one-page proof sheet of your numbers.
+
+What to gather depends on your work:
+
+| If you work in | Bring numbers like |
+| --- | --- |
+| Sales or business development | Quota and attainment, revenue, deal size, win rate, new accounts |
+| Project or program management | Budget size, schedule, number of projects, on time and on budget rate, team size |
+| Engineering, design, or technical work | Project size or value, systems built, defects or downtime reduced, time saved |
+| Operations, finance, or HR | Costs saved, cycle time, volume handled, error rate, headcount supported |
+| Leadership | Team size, budget, retention, promotions, business results your team drove |
+| Early career | GPA if strong, projects, internships, team size, anything you built, grew, or improved |
+
+For each number, know the before and after, the time frame, and your part in it. Know these cold, because a good interviewer will ask, "How did you measure that?"
+
+Can't find exact figures? Use honest ranges ("about 20%," "more than 50 projects") and be ready to explain how you estimated. Never share confidential numbers from an employer, like unreleased financials. Percentages and ranges usually tell the story without giving anything away.
+
+**AI prompt: Build your proof sheet**
+
+```
+Help me build a one-page proof sheet of my results for job interviews.
+
+Interview me about each job on my resume. Ask about the scale of my work (budget, team size, volume, customers), what improved because of me, and how it was measured. Push me for before-and-after numbers and time frames. If I don't know a number, help me find an honest estimate or another way to show impact.
+
+Then organize my results in a table: the result, the number, the time frame, and the kind of skill or requirement it proves. If I've included a job description, match each result to its requirements.
+
+Do not invent or round up numbers. Flag anything that sounds confidential so I can generalize it.
+
+Job description (optional, if you have one):
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+```
+
+## Step 2: Build your story bank
+
+Yes, we're still doing behavioral interviews. "Tell me about a time" questions are how most companies evaluate you, and the best answers are stories you've already prepared.
+
+You don't need 50 stories. You need 6 to 8 strong ones you can adapt to almost any question. Cover these:
+
+- A big win you're proud of, with a result you can measure
+- A time you failed or made a mistake, and what you changed
+- A conflict with a coworker, manager, or client
+- A time you led without being the boss
+- A time you handled change, ambiguity, or a tight deadline
+- A time you improved a process or fixed something broken
+- If you manage people: coaching someone, a hard conversation, and building a team
+
+Use the STAR format: **Situation, Task, Action, Result.** Spend the most time on Action (what *you* did, not the team) and end with a Result. Pull the number from your proof sheet (Step 1). If there isn't one, say what changed. Aim for about two minutes per story.
+
+**AI prompt: Build your story bank**
+
+```
+Help me build a story bank for behavioral interviews.
+
+Interview me one story at a time. For each story category, ask me questions to pull out the details: what happened, what I specifically did, and what the result was. Ask follow-up questions if my answer is vague or missing a result. Then write the story in STAR format (Situation, Task, Action, Result), in my own words, about 2 minutes long when spoken.
+
+Use only the details I give you. Do not invent numbers or results. If a result is missing, ask me for it.
+
+Categories: a big win, a failure, a conflict, leading without authority, handling change, improving a process[, coaching someone, a hard conversation, building a team].
+
+When we're done, make a table of my stories and the kinds of questions each one answers. If I've included a job description, show which story best answers each of its top requirements.
+
+Job description (optional, if you have one):
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+```
+
+## Step 3: Decode the job description
 
 The job description is the closest thing you'll get to the test questions. Most interview questions map back to it. Read it three ways:
 
@@ -59,7 +134,7 @@ My resume:
 [PASTE YOUR RESUME]
 ```
 
-## Step 2: Research the company and the people
+## Step 4: Research the company and the people
 
 Most candidates skim the company website. The ones who stand out can talk about where the business is going and how this role helps it get there. Spend 30 minutes on the company before you spend any time on the people.
 
@@ -131,79 +206,6 @@ My resume:
 ```
 
 Keep it professional. Mentioning that you saw their post on a topic you care about is great. Bringing up details that feel like you dug too deep is not.
-
-## Step 3: Know your numbers
-
-The strongest candidates answer with data. "I improved the process" is forgettable. "I cut our approval time from 10 days to 4" gets written down. Before you build your stories, pull together a one-page proof sheet of your numbers.
-
-What to gather depends on your work:
-
-| If you work in | Bring numbers like |
-| --- | --- |
-| Sales or business development | Quota and attainment, revenue, deal size, win rate, new accounts |
-| Project or program management | Budget size, schedule, number of projects, on time and on budget rate, team size |
-| Engineering, design, or technical work | Project size or value, systems built, defects or downtime reduced, time saved |
-| Operations, finance, or HR | Costs saved, cycle time, volume handled, error rate, headcount supported |
-| Leadership | Team size, budget, retention, promotions, business results your team drove |
-| Early career | GPA if strong, projects, internships, team size, anything you built, grew, or improved |
-
-For each number, know the before and after, the time frame, and your part in it. Know these cold, because a good interviewer will ask, "How did you measure that?"
-
-Can't find exact figures? Use honest ranges ("about 20%," "more than 50 projects") and be ready to explain how you estimated. Never share confidential numbers from an employer, like unreleased financials. Percentages and ranges usually tell the story without giving anything away.
-
-**AI prompt: Build your proof sheet**
-
-```
-Help me build a one-page proof sheet of my results for an interview for the role below.
-
-Interview me about each job on my resume. Ask about the scale of my work (budget, team size, volume, customers), what improved because of me, and how it was measured. Push me for before-and-after numbers and time frames. If I don't know a number, help me find an honest estimate or another way to show impact.
-
-Then organize my results in a table: the result, the number, the time frame, and which requirement in the job description it proves.
-
-Do not invent or round up numbers. Flag anything that sounds confidential so I can generalize it.
-
-Job description:
-[PASTE THE JOB DESCRIPTION]
-
-My resume:
-[PASTE YOUR RESUME]
-```
-
-## Step 4: Build your story bank
-
-Yes, we're still doing behavioral interviews. "Tell me about a time" questions are how most companies evaluate you, and the best answers are stories you've already prepared.
-
-You don't need 50 stories. You need 6 to 8 strong ones you can adapt to almost any question. Cover these:
-
-- A big win you're proud of, with a result you can measure
-- A time you failed or made a mistake, and what you changed
-- A conflict with a coworker, manager, or client
-- A time you led without being the boss
-- A time you handled change, ambiguity, or a tight deadline
-- A time you improved a process or fixed something broken
-- If you manage people: coaching someone, a hard conversation, and building a team
-
-Use the STAR format: **Situation, Task, Action, Result.** Spend the most time on Action (what *you* did, not the team) and end with a Result. Pull the number from your proof sheet. If there isn't one, say what changed. Aim for about two minutes per story.
-
-**AI prompt: Build your story bank**
-
-```
-Help me build a story bank for behavioral interviews for the role below.
-
-Interview me one story at a time. For each story category, ask me questions to pull out the details: what happened, what I specifically did, and what the result was. Ask follow-up questions if my answer is vague or missing a result. Then write the story in STAR format (Situation, Task, Action, Result), in my own words, about 2 minutes long when spoken.
-
-Use only the details I give you. Do not invent numbers or results. If a result is missing, ask me for it.
-
-Categories: a big win, a failure, a conflict, leading without authority, handling change, improving a process[, coaching someone, a hard conversation, building a team].
-
-When we're done, make a table showing which of my stories best answers each of the top requirements in the job description.
-
-Job description:
-[PASTE THE JOB DESCRIPTION]
-
-My resume:
-[PASTE YOUR RESUME]
-```
 
 ## Step 5: Practice out loud, then find your red flags
 
