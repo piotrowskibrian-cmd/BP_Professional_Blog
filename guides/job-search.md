@@ -19,6 +19,8 @@ That doesn't mean you shouldn't apply. It means applying is only half the job. T
 
 This guide shows you how to do all three: where jobs actually get posted, how to use AI and job sites to find the right ones, and how to apply in a way that gets noticed. Each step has AI prompts you can copy into Claude, ChatGPT, Gemini, or whatever tool you use. Anywhere you see **[BRACKETS]**, replace it with your own information.
 
+**Free download:** [The Offer Letter Job Search Tracker](/assets/downloads/offer-letter-job-search-tracker.xlsx) (Excel; also opens in Google Sheets and Numbers) to track applications, follow-ups, and your numbers.
+
 This guide pairs with the [Networking Guide](/guides/networking/) and the [Resume Prep Guide](/guides/resume/). Use all three together.
 
 ## Step 1: Know exactly what you're looking for
@@ -202,7 +204,7 @@ My resume:
 
 ## Step 6: Track it, follow up, and stay steady
 
-A job search is a project. Treat it like one. Keep a simple tracker in a spreadsheet or notes app:
+A job search is a project. Treat it like one. Download the free [Offer Letter Job Search Tracker](/assets/downloads/offer-letter-job-search-tracker.xlsx) (an Excel file that also opens in Google Sheets and Numbers). It tracks every application, flags overdue follow-ups, and calculates your response and interview rates for you. Or use any spreadsheet with these columns:
 
 | Company | Role and link | Date applied | Resume version | Contact and outreach | Status | Next step and date |
 | --- | --- | --- | --- | --- | --- | --- |
