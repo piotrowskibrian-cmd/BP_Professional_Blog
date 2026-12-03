@@ -1,0 +1,6 @@
+{%- assign guides_live = false -%}
+{%- if site.guides_launch -%}
+  {%- assign launch_s = site.guides_launch | date: '%s' | plus: 0 -%}
+  {%- assign now_s = site.time | date: '%s' | plus: 0 -%}
+  {%- if now_s >= launch_s -%}{%- assign guides_live = true -%}{%- endif -%}
+{%- endif -%}

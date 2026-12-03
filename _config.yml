@@ -21,6 +21,9 @@ buttondown: "theofferletter"
 # Google Analytics 4 measurement ID. Leave empty ("") to turn analytics off.
 google_analytics: "G-KMDRRX8NZV"
 
+# Guides go public (menu link + search indexing) at this time.
+guides_launch: "2026-12-07 08:00:00 -0600"
+
 # Podcast. Episodes are pulled from this feed on every build and once a day.
 podcast:
   name: "The Offer Letter – Candidate Spotlight"

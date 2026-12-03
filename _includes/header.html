@@ -1,4 +1,5 @@
 {%- assign path = page.url -%}
+{%- include guides-live.html -%}
 <header class="masthead">
   <div class="wrap masthead-inner">
     <a class="brand" href="{{ '/' | relative_url }}" aria-label="The Offer Letter, home">
@@ -11,6 +12,7 @@
     <nav class="nav" aria-label="Main">
       <a href="{{ '/blog/' | relative_url }}" {% if path contains '/blog' or page.layout == 'post' %}aria-current="page"{% endif %}>Blog</a>
       <a href="{{ '/podcast/' | relative_url }}" {% if path contains '/podcast' %}aria-current="page"{% endif %}>Podcast</a>
+      {% if guides_live %}<a href="{{ '/guides/' | relative_url }}" {% if path contains '/guides' %}aria-current="page"{% endif %}>Guides</a>{% endif %}
       <a href="{{ '/about/' | relative_url }}" {% if path contains '/about' %}aria-current="page"{% endif %}>About</a>
     </nav>
   </div>

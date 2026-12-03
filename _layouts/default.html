@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/images/icon.png' | relative_url }}">
   {% feed_meta %}
-  {% if page.unlisted %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% include guides-live.html %}{% assign noindex = page.unlisted %}{% if page.launch_gated and guides_live %}{% assign noindex = false %}{% endif %}{% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   {% seo %}
   {% include analytics.html %}
 </head>

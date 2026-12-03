@@ -4,6 +4,7 @@ layout: guide
 permalink: /guides/resume/
 sitemap: false
 unlisted: true
+launch_gated: true
 description: Build a resume that gets the interview, from structure and results-driven bullets to tailoring, red flags, and LinkedIn. Every step comes with a prompt you can copy.
 companion_url: /guides/interview/
 companion_title: Interview Guide
