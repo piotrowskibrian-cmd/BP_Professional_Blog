@@ -1,0 +1,61 @@
+{%- comment -%}
+  Tells Google and AI search exactly who Brian is, so he isn't confused with
+  other people named Brian Piotrowski. Output on the home and About pages.
+{%- endcomment -%}
+{%- capture person -%}
+{
+    "@type": "Person",
+    "@id": "{{ site.url }}/#brian",
+    "name": "Brian Piotrowski",
+    "url": "{{ site.url }}/about/",
+    "image": "{{ site.url }}/assets/images/brian-piotrowski.jpg",
+    "email": "mailto:{{ site.email }}",
+    "jobTitle": "Talent Acquisition Leader",
+    "description": "Talent acquisition leader in architecture, engineering, and construction (AEC). Writer of The Offer Letter blog and host of The Offer Letter – Candidate Spotlight podcast at brianpiotrowski.com.",
+    "disambiguatingDescription": "Corporate talent acquisition leader in the AEC industry; creator of The Offer Letter at brianpiotrowski.com.",
+    "knowsAbout": ["Talent acquisition", "Recruiting", "Technical recruiting", "AEC industry hiring", "Early career recruiting", "Recruiting technology", "Job search"],
+    "sameAs": [
+      "{{ site.linkedin }}",
+      "{{ site.podcast.apple }}",
+      "{{ site.podcast.spotify }}",
+      "{{ site.podcast.youtube }}",
+      "{{ site.podcast.amazon }}",
+      "{{ site.podcast.iheart }}"
+    ]
+  }
+{%- endcapture -%}
+{%- if page.url == "/about/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "{{ site.url }}/about/",
+  "mainEntity": {{ person }}
+}
+</script>
+{%- elsif page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {{ person }},
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": "{{ site.title }}",
+      "description": "{{ site.description | strip_newlines | strip }}",
+      "author": { "@id": "{{ site.url }}/#brian" },
+      "publisher": { "@id": "{{ site.url }}/#brian" }
+    },
+    {
+      "@type": "PodcastSeries",
+      "name": "{{ site.podcast.name }}",
+      "url": "{{ site.url }}/podcast/",
+      "webFeed": "{{ site.podcast.feed }}",
+      "author": { "@id": "{{ site.url }}/#brian" }
+    }
+  ]
+}
+</script>
+{%- endif %}

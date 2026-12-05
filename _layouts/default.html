@@ -11,6 +11,7 @@
   {% feed_meta %}
   {% include guides-live.html %}{% assign noindex = page.unlisted %}{% if page.launch_gated and guides_live %}{% assign noindex = false %}{% endif %}{% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   {% seo %}
+  {% include person-schema.html %}
   {% include analytics.html %}
 </head>
 <body class="{{ page.body_class }}">
