@@ -67,6 +67,8 @@ collections:
   episodes:
     output: true
     permalink: /podcast/:name/
+  episode_redirects:   # old-site episode addresses, generated at build
+    output: true
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }

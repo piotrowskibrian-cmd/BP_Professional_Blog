@@ -86,6 +86,19 @@ def slugify(s):
     return s[:80].rstrip("-")
 
 
+def old_slugs(title):
+    """Addresses the old site used for an episode: the full title as a slug,
+    with and without the trailing episode number."""
+    t = html.unescape(title)
+    out = []
+    for variant in (re.sub(r"\s*#\s*\d+\s*$", "", t), t):
+        s = re.sub(r"[\u2019'`]", "", variant.lower())
+        s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+        if s and s not in out:
+            out.append(s)
+    return out
+
+
 SUFFIX = re.compile(r"[\s.\-\u2013\u2014|]*Candidate Spotlight(?:\s+Episode)?\s*#\s*\d+\s*$", re.I)
 NAME = r"[A-Z][\w.\-]+(?: [A-Z][\w.\-]+){1,2}"
 
@@ -138,6 +151,13 @@ def main():
     for f in os.listdir(out_dir):
         if f.endswith(".md"):
             os.remove(os.path.join(out_dir, f))
+    # Redirects from the old site's episode addresses (full-title slugs,
+    # e.g. /podcast/from-design-tables-to-lng-pipelines-brian-hannigans-journey-candidate-spotlight)
+    redir_dir = os.path.join(ROOT, "_episode_redirects")
+    os.makedirs(redir_dir, exist_ok=True)
+    for f in os.listdir(redir_dir):
+        if f.endswith(".html"):
+            os.remove(os.path.join(redir_dir, f))
     used = set()
     for it in ch.findall("item"):
         title = text(it, "title")
@@ -172,6 +192,12 @@ def main():
             "url": f"/podcast/{slug}/",
         }
         show["episodes"].append(ep)
+        for old in old_slugs(title):
+            if old != slug and old not in used:
+                used.add(old)
+                with open(os.path.join(redir_dir, old + ".html"), "w", encoding="utf-8") as f:
+                    f.write(f"---\nlayout: redirect\npermalink: /podcast/{old}/\n"
+                            f"redirect_to: {ep['url']}\nsitemap: false\n---\n")
         front = {k: ep[k] for k in ("title", "topic", "guest", "number", "trailer", "date",
                                     "audio", "duration", "image", "summary")}
         front["description"] = ep["summary"]

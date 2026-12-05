@@ -5,3 +5,5 @@ sitemap: false
 ---
 <p>That page isn't here. It may have moved when the site changed hosts.</p>
 <p><a href="{{ '/blog/' | relative_url }}">Browse all posts</a> or <a href="{{ '/' | relative_url }}">go to the home page</a>.</p>
+<p id="podcast-hint" hidden>Looking for a podcast episode? <a href="{{ '/podcast/' | relative_url }}">All Candidate Spotlight episodes are here.</a></p>
+<script>if (location.pathname.indexOf("/podcast/") === 0) document.getElementById("podcast-hint").hidden = false;</script>
