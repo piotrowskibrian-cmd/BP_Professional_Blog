@@ -17,7 +17,7 @@
     - title: LinkedIn Guide
       url: /guides/linkedin/
       summary: Audit and fix your LinkedIn profile with AI, using a recruiter's own profile as the before-and-after.
-      prompts: 7
+      prompts: 8
     - title: Resume Prep Guide
       url: /guides/resume/
       summary: Build a resume that gets the interview, from results-driven bullets to tailoring, red flags, and LinkedIn.
