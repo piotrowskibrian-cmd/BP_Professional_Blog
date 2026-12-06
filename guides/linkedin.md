@@ -41,7 +41,9 @@ Copying and pasting your profile into AI works, but your data export is faster a
 | Connections | Everyone you're connected to: name, company, title, date connected, and sometimes email | Yes, for Step 8, with the email column deleted |
 | Rich Media and Invitations | Posts you've shared, and connection requests you've sent and received | Optional. Useful for reviewing how active you are and how you write connection notes. |
 | Jobs folder | Jobs you've applied to and saved, your job search preferences, and saved answers to screening questions | Only if you want help with your search. It's personal, so share what you need, not the whole folder. |
-| Ad Targeting | The categories LinkedIn uses to show you ads, which is how LinkedIn sees you | Not needed, but worth a look. It shows how LinkedIn's algorithm has you pegged. |
+| Ad Targeting | The categories LinkedIn uses to show you ads, which is how LinkedIn sees you | Yes, for Step 9. It shows how LinkedIn's algorithm has you pegged. |
+| Inferences about you | Conclusions LinkedIn has drawn about your career and interests | Yes, for Step 9 |
+| Inferred Credibility Scores | LinkedIn's scores for how notable you are and what topics it thinks you know. Not in every export. | Yes, for Step 9 |
 | Messages | Every message you've sent and received | No. It's other people's private conversations. |
 | Phone numbers, email addresses, verifications, receipts | Your personal and account details | No, never |
 
@@ -224,6 +226,8 @@ So why bother? Because skills feed the search. Recruiters can search and filter 
 
 Don't worry about endorsements. Nobody hires you because 30 people clicked a button.
 
+What does count is other people vouching for you. A recommendation, being tagged in someone's post, or being quoted says far more than a skills list, and LinkedIn appears to track it too. In my own data, that was my lowest score (see Step 9).
+
 **AI prompt: Skills for your search**
 
 ```
@@ -269,6 +273,7 @@ Make it easy for them:
 - **Custom URL:** change your profile link to linkedin.com/in/yourname instead of a string of numbers.
 - **Contact info:** add your email and website, and label your links (for example, "Portfolio" or "Blog" instead of "Personal"). Mine said "Personal," which tells people nothing.
 - **Location:** list the city you want to work in, or the nearest metro area. Recruiters search by location.
+- **Advertising data:** see what LinkedIn uses to target ads to you, and turn off what you don't want used. Step 9 explains why it's worth a look.
 
 **AI prompt: Ask for recommendations**
 
@@ -314,6 +319,37 @@ Use only what's in the file. If a title is unclear, say so rather than guessing.
 
 Then use the [Networking Guide](/guides/networking/) to turn that list into conversations.
 
+## Step 9: See what LinkedIn thinks of you
+
+Your export also includes LinkedIn's opinion of you. Three files show how its algorithm has you labeled, and it isn't always right.
+
+- **Ad Targeting:** how advertisers can reach you, including your age range, seniority, job titles, interests, and audience labels.
+- **Inferences about you:** a short list of conclusions LinkedIn has drawn about you, like your career field and interests.
+- **Inferred Credibility Scores:** LinkedIn's weekly scores for how notable you are and how much you know about specific topics. LinkedIn doesn't say exactly how it uses them, but they show how it sees your expertise. Not every export includes this file.
+
+**What I found in mine.** Some of it was spot on. LinkedIn scored me 4 out of 4 for role and experience in AEC recruiting, talent acquisition leadership, and early career programs. Some of it was wrong: one file says I'm not an HR professional, and another thinks I studied religion and philosophy. Two findings were actually useful:
+
+- **My experience scored high, but validation scored 1 out of 4.** LinkedIn trusts what I've done. It just doesn't see many other people vouching for it. Recommendations, being tagged in other people's posts, and being quoted are how you close that gap.
+- **My "Event speaker" and "Media recognition" scores were both zero.** I want to speak at conferences in 2027, so that's what I'm working on now. My "Public reach" and "Thought leadership" scores did move up this fall, around the time my writing and podcast got more consistent.
+
+**If you're job searching quietly, look at the audience labels.** "Career Changers" is one of the labels advertisers can target, and LinkedIn decides who fits based on your profile and activity. To limit how your data is used for ads, go to **Settings & Privacy, then Advertising data**, and turn off the settings you don't want used.
+
+**AI prompt: See how LinkedIn sees you**
+
+```
+I've attached three files from my LinkedIn data export: Ad Targeting, Inferences about you, and Inferred Credibility Scores (if my export has it). Tell me how LinkedIn sees me.
+
+I want to be known for: [WHAT YOU WANT TO BE KNOWN FOR]
+
+1. Summarize how LinkedIn labels me: seniority, job function, job titles, interests, and audience labels.
+2. List anything that's wrong or out of date, and anything I might not want advertisers to target, especially if I'm job searching quietly.
+3. If the credibility scores file is attached, list the topics where I score highest and lowest, and which parts of my scores are weakest (for example, content or validation).
+4. Compare all of that to what I want to be known for. Where is the gap?
+5. Give me 5 specific things to do on LinkedIn in the next 90 days to close that gap. Only suggest things I can honestly do.
+```
+
+The point isn't to chase a score. It's to see where LinkedIn's picture of you doesn't match the one you want, and fix the parts you can.
+
 ## How I used Claude on my own profile
 
 Here's exactly what I did, so you can copy it:
@@ -321,9 +357,10 @@ Here's exactly what I did, so you can copy it:
 1. **Downloaded my LinkedIn data** and picked out the profile files: Profile, Positions, Skills, and Education.
 2. **Gave them to Claude** and asked for an honest recruiter's audit, with a score for every section.
 3. **Asked it to analyze my connections,** using overall counts only, to understand who my network actually is.
-4. **Had it draft rewrites** of my headline, About section, and weakest experience entry.
-5. **Edited every draft myself.** Claude doesn't know my numbers, so it left blanks like [NUMBER] for me to fill in instead of guessing. Anything that didn't sound like me got rewritten or cut.
-6. **Made the changes over a week,** starting with the five that mattered most, instead of trying to fix everything at once.
+4. **Looked at what LinkedIn thinks of me,** using the ad targeting, inferences, and credibility score files, to find the gap between how LinkedIn sees me and how I want to be seen.
+5. **Had it draft rewrites** of my headline, About section, and weakest experience entry.
+6. **Edited every draft myself.** Claude doesn't know my numbers, so it left blanks like [NUMBER] for me to fill in instead of guessing. Anything that didn't sound like me got rewritten or cut.
+7. **Made the changes over a week,** starting with the five that mattered most, instead of trying to fix everything at once.
 
 The whole audit took less than an hour. The changes are the part that takes real thought, and that part is still yours.
 
