@@ -25,8 +25,9 @@ Jobs are growing in some places and shrinking in others. Here's where the jobs w
 **Growing**
 
 - **Health care and social assistance: +24,500.** Health care alone added 17,000 jobs, including 8,000 at hospitals.
-- **Professional and business services: +17,000.** That follows a 70,000 gain in October, including 33,000 in professional, scientific, and technical services, the category that includes engineering and architecture firms.
+- **Professional and business services: +17,000.** That follows a 70,000 gain in October, including 33,000 in professional, scientific, and technical services, the category that includes engineering and architecture firms. Architecture and engineering firms alone added 6,700 jobs in November, reaching 1,793,300, up 2.9% from a year ago.
 - **Manufacturing: +13,000.** The gains came from computer and electronic products, semiconductors, and fabricated metal. Manufacturing has added 117,000 jobs since its low point in December 2025.
+- **Construction: +8,000.** The industry's unemployment rate fell to 3.2%, the lowest for any November on record ([AGC](https://www.agc.org/news/2026/12/04/contractors-add-8000-jobs-november-industry-unemployment-rate-falls-record-november-low-32-politics)). The growth is in nonresidential work. Residential construction lost 3,700 jobs, its second monthly decline in a row ([NAHB](https://eyeonhousing.org/2026/12/u-s-labor-market-softens-in-november/)).
 
 **Shrinking**
 
@@ -78,6 +79,8 @@ The job market isn't booming, and it isn't broken. It's uneven. The openings are
 
 - [BLS, Job Openings and Labor Turnover Survey, October 2026](https://www.bls.gov/news.release/jolts.htm)
 - [BLS, The Employment Situation, November 2026](https://www.bls.gov/news.release/empsit.nr0.htm)
+- [Associated General Contractors of America, November 2026 construction jobs](https://www.agc.org/news/2026/12/04/contractors-add-8000-jobs-november-industry-unemployment-rate-falls-record-november-low-32-politics)
+- [NAHB Eye on Housing, U.S. Labor Market Softens in November](https://eyeonhousing.org/2026/12/u-s-labor-market-softens-in-november/)
 - [Challenger, Gray & Christmas, November 2026 Job Cuts Report](https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/)
 - [Indeed Hiring Lab, US Labor Market Snapshot, November 2026](https://hiringlab.indeed.com/2026/11/24/us-labor-market-snapshot-november-2026/)
 - [Indeed Hiring Lab, A Restless Labor Market](https://hiringlab.indeed.com/2026/11/18/a-restless-labor-market/)
