@@ -2,8 +2,6 @@
 title: The Offer Letter Interview Guide
 layout: guide
 permalink: /guides/interview/
-sitemap: false
-unlisted: true
 launch_gated: true
 description: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer. Every step comes with a prompt you can copy.
 companion_url: /guides/resume/

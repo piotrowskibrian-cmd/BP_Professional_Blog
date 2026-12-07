@@ -2,8 +2,6 @@
 title: The Offer Letter LinkedIn Guide
 layout: guide
 permalink: /guides/linkedin/
-sitemap: false
-unlisted: true
 launch_gated: true
 description: Audit and fix your LinkedIn profile with AI, using a recruiter's own profile as the before-and-after. Every step comes with a prompt you can copy.
 companion_url: /guides/networking/

@@ -2,8 +2,6 @@
 title: The Offer Letter Networking Guide
 layout: guide
 permalink: /guides/networking/
-sitemap: false
-unlisted: true
 launch_gated: true
 description: Get in front of the right people on LinkedIn, at events, and through local groups, even if you hate networking. Comes with AI prompts and a free tracker.
 companion_url: /guides/job-search/
