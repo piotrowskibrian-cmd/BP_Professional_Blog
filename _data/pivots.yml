@@ -1,0 +1,115 @@
+# Skills-to-roles finder data for the Career Pivot Guide.
+# type: close = similar job in a growing industry, or a short step
+#       side  = a side door into a different field, using skills you have
+# time: how long the bridge usually takes before you can apply
+- id: programmer
+  label: Software developer or programmer
+  skills: [Writing and debugging code, Systems thinking, Solving technical problems, Working with data, Documentation]
+  moves:
+    - {role: Software developer at a manufacturer, health system, utility, or engineering firm, type: close, why: "Same work, in industries that are still hiring and often compete less for talent than big tech.", bridge: "None. Rewrite your resume for the industry.", time: Now}
+    - {role: Data engineer or data analyst, type: close, why: "Uses your coding and data skills directly.", bridge: "SQL and a BI tool like Power BI, if you don't have them.", time: 0-3 months}
+    - {role: Cybersecurity analyst, type: side, why: "Information security analysts are projected to grow 29% from 2024 to 2034.", bridge: "CompTIA Security+ or a similar certification.", time: 2-6 months}
+    - {role: Data center or IT infrastructure operations, type: side, why: "The data center build-out needs people who understand systems.", bridge: "A cloud or networking certification helps.", time: 1-6 months}
+    - {role: Solutions or sales engineer, type: side, why: "Technical depth plus explaining it to customers.", bridge: "None, if you can show you work well with customers.", time: Now}
+- id: accountant
+  label: Accountant
+  skills: [Financial reporting, Month-end close, Budgets and forecasts, Audits and compliance, ERP and accounting systems, Attention to detail]
+  moves:
+    - {role: Project or cost accountant at a construction or engineering firm, type: close, why: "These firms need people who can track costs job by job.", bridge: "Learn the basics of construction contracts and job costing.", time: 0-3 months}
+    - {role: Health care finance or revenue cycle, type: close, why: "Health care is the biggest source of projected job growth.", bridge: "Learn the basics of medical billing and payers.", time: 0-3 months}
+    - {role: Cost accountant at a manufacturer, type: close, why: "Manufacturing has added jobs since its low point in December 2025.", bridge: "None. Emphasize inventory and cost work.", time: Now}
+    - {role: Project controls analyst or cost estimator, type: side, why: "Your side door into engineering and construction.", bridge: "Scheduling software like Primavera P6, or an estimating course.", time: 2-6 months}
+    - {role: Financial planning and analysis (FP&A), type: side, why: "Moves you from recording numbers to shaping decisions.", bridge: "Advanced Excel or Power BI. A CMA if postings ask for it.", time: 1-6 months}
+- id: analyst
+  label: Business, data, marketing, or operations analyst
+  skills: [Excel and spreadsheets, SQL or BI tools, Turning data into decisions, Reporting, Presenting to leaders]
+  moves:
+    - {role: Analyst at a health system, manufacturer, utility, or engineering firm, type: close, why: "Same skills, in industries that are still growing.", bridge: "None. Translate your results into their language.", time: Now}
+    - {role: Project controls or scheduling analyst, type: side, why: "Big construction and engineering projects live or die on catching cost and schedule problems early.", bridge: "Primavera P6 or similar scheduling software.", time: 2-4 months}
+    - {role: Supply chain or operations analyst, type: close, why: "Manufacturing and logistics run on this work.", bridge: "A Lean Six Sigma Green Belt helps.", time: 1-3 months}
+    - {role: Quality analyst in manufacturing, type: side, why: "Data plus process improvement.", bridge: "Lean Six Sigma Green Belt.", time: 1-3 months}
+    - {role: Data scientist, type: side, why: "Data scientists are projected to grow 34% from 2024 to 2034.", bridge: "Python and statistics, plus a project you can show.", time: 3-12 months}
+- id: teacher
+  label: Teacher
+  skills: [Explaining hard things simply, Planning and organizing, Managing a room, Assessing progress, Working with parents and stakeholders]
+  moves:
+    - {role: Corporate trainer or learning and development specialist, type: close, why: "Teaching adults instead of students.", bridge: "Learn a course-building tool like Articulate.", time: 0-3 months}
+    - {role: Clinical or patient educator at a hospital, type: side, why: "Your side door into health care.", bridge: "Depends on the role. Some want health care experience.", time: 0-6 months}
+    - {role: Instructional designer, type: side, why: "Designing learning is what you've been doing.", bridge: "A short instructional design course and a portfolio sample.", time: 2-6 months}
+    - {role: Recruiter or talent acquisition coordinator, type: side, why: "Relationships, organization, and reading people.", bridge: "None. Show you can manage many people at once.", time: Now}
+- id: retail-manager
+  label: Retail or restaurant manager
+  skills: [Running a team, Scheduling, Budgets and cost control, Customer service under pressure, Inventory, Safety and compliance]
+  moves:
+    - {role: Operations or project coordinator at a construction or manufacturing company, type: side, why: "Scheduling, budgets, and people are the job.", bridge: "OSHA 10 or 30 shows you take safety seriously.", time: 0-1 months}
+    - {role: Logistics or warehouse supervisor, type: close, why: "Same shift and team management, different product.", bridge: "Forklift or safety certification helps.", time: Now}
+    - {role: Patient services or front office manager, type: side, why: "Health care needs people who can run a busy front desk well.", bridge: "Learn the basics of health care privacy rules.", time: 0-3 months}
+    - {role: Facilities coordinator, type: side, why: "Keeping a building, vendors, and schedules on track.", bridge: "None to start.", time: Now}
+- id: admin
+  label: Administrative assistant
+  skills: [Organizing calendars and documents, Vendor and team coordination, Office software, Keeping projects on track, Confidentiality]
+  moves:
+    - {role: Project coordinator, type: close, why: "You already keep busy teams on track.", bridge: "A CAPM project management certification helps.", time: 0-3 months}
+    - {role: Document controller at an engineering or construction firm, type: side, why: "Big projects run on organized documents and versions.", bridge: "Learn the basics of construction documents.", time: 0-2 months}
+    - {role: Medical office coordinator, type: side, why: "Health care support jobs are projected to grow 12.4% from 2024 to 2034.", bridge: "Learn scheduling and privacy basics.", time: 0-3 months}
+    - {role: Purchasing or procurement assistant, type: side, why: "Vendors, orders, and follow-through.", bridge: "None to start.", time: Now}
+- id: customer-service
+  label: Customer service or call center rep
+  skills: [Staying calm under pressure, Solving problems in real time, Learning systems quickly, Clear communication, Documentation]
+  moves:
+    - {role: Patient access representative, type: side, why: "Your side door into health care.", bridge: "Learn insurance and scheduling basics.", time: 0-2 months}
+    - {role: Dispatcher, type: side, why: "Real-time problem solving for field teams, utilities, or logistics.", bridge: "None to start.", time: Now}
+    - {role: Customer success associate, type: close, why: "Helping customers succeed instead of just answering tickets.", bridge: "None. Show results you drove.", time: Now}
+- id: military
+  label: Military service member or veteran
+  skills: [Leadership, Following and writing procedures, Equipment and maintenance, Safety, Working under pressure, Security clearance]
+  moves:
+    - {role: Operations or facilities manager, type: close, why: "Running people, procedures, and equipment.", bridge: "Translate your military titles and duties into civilian terms.", time: Now}
+    - {role: Data center technician, type: side, why: "Procedures, equipment, and uptime matter more than a tech background.", bridge: "A CompTIA certification helps.", time: 0-3 months}
+    - {role: Safety (EHS) specialist, type: side, why: "Safety culture is what you know.", bridge: "OSHA 30, then a safety certification.", time: 1-6 months}
+    - {role: Logistics or supply chain manager, type: close, why: "Moving people and things on a schedule.", bridge: "None to start.", time: Now}
+- id: warehouse
+  label: Warehouse or logistics worker
+  skills: [Equipment operation, Safety, Inventory systems, Physical work, Working shifts]
+  moves:
+    - {role: Manufacturing production worker, type: close, why: "Manufacturing has added jobs since its low point in December 2025.", bridge: "None to start.", time: Now}
+    - {role: Maintenance technician, type: side, why: "Many employers train on the job.", bridge: "A community college or apprenticeship program.", time: 3-12 months}
+    - {role: Supply chain coordinator, type: side, why: "You know how inventory really moves.", bridge: "Excel skills.", time: 0-3 months}
+    - {role: Data center technician, type: side, why: "Shift work, equipment, and procedures.", bridge: "A CompTIA certification helps.", time: 1-3 months}
+- id: marketing
+  label: Marketing, media, or journalism
+  skills: [Writing on deadline, Storytelling, Design, Research, Social media]
+  moves:
+    - {role: Proposal or marketing coordinator at an engineering or architecture firm, type: side, why: "These firms win work with proposals, and many struggle to find writers.", bridge: "None. Bring writing samples.", time: Now}
+    - {role: Health care communications, type: side, why: "Health systems need clear writers.", bridge: "None to start.", time: Now}
+    - {role: Technical writer, type: side, why: "Making complicated things clear.", bridge: "A writing sample on a technical topic.", time: 0-2 months}
+- id: finance
+  label: Banking or financial services
+  skills: [Numbers and analysis, Compliance, Reporting, Client relationships, Attention to detail]
+  moves:
+    - {role: Project accountant or cost controller in construction, type: side, why: "Tracking money on big projects.", bridge: "Learn construction job costing basics.", time: 0-3 months}
+    - {role: Revenue cycle analyst in health care, type: side, why: "Health care is the biggest source of projected job growth.", bridge: "Learn medical billing basics.", time: 0-3 months}
+    - {role: Financial analyst at a manufacturer, type: close, why: "Same analysis, a growing industry.", bridge: "None to start.", time: Now}
+- id: insurance
+  label: Insurance claims, underwriting, or back office
+  skills: [Documentation, Assessing risk, Regulations, Handling upset customers, Estimating damage or cost]
+  moves:
+    - {role: Construction estimator, type: side, why: "Property claims work teaches you what things cost to build and repair.", bridge: "An estimating course or software.", time: 1-6 months}
+    - {role: Property restoration project coordinator, type: side, why: "You already understand damage, scope, and insurance.", bridge: "None to start.", time: Now}
+    - {role: Risk or compliance analyst, type: close, why: "Same judgment, more industries need it.", bridge: "None to start.", time: Now}
+    - {role: Patient access or revenue cycle in health care, type: side, why: "You know insurance from the inside.", bridge: "Learn medical billing basics.", time: 0-2 months}
+- id: sales
+  label: Sales
+  skills: [Building relationships, Handling objections, Hitting targets, Negotiating, Presenting]
+  moves:
+    - {role: Sales in a growing industry like construction products, energy, or health care, type: close, why: "Same skills, products people are still buying.", bridge: "Learn the product and the buyer.", time: Now}
+    - {role: Recruiter, type: side, why: "Recruiting is selling a job to people who aren't looking.", bridge: "None. Show your numbers.", time: Now}
+    - {role: Customer success or account manager, type: close, why: "Keeping and growing customers you already won.", bridge: "None to start.", time: Now}
+- id: trades
+  label: Electrician or skilled trades
+  skills: [Electrical and mechanical work, Safety, Troubleshooting, Reading drawings, Working on a crew]
+  moves:
+    - {role: Data center technician or electrician, type: close, why: "The data center build-out needs electrical skills.", bridge: "None, if you're licensed.", time: Now}
+    - {role: Wind turbine or solar technician, type: close, why: "The two fastest-growing jobs from 2024 to 2034, at 50% and 42%.", bridge: "Manufacturer or community college training.", time: 1-6 months}
+    - {role: Building automation technician, type: side, why: "Electrical skills plus controls.", bridge: "A controls or building automation course.", time: 2-6 months}
+    - {role: Construction superintendent or estimator, type: side, why: "You know how the work really gets done.", bridge: "An estimating or project management course.", time: 1-6 months}

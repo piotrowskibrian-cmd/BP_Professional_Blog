@@ -1,0 +1,73 @@
+<section class="pivot-finder" id="pivot-finder" aria-label="Skills-to-roles finder">
+  <h2>Skills-to-roles finder</h2>
+  <p class="pivot-intro">Pick the work you've done. You'll see roles in growing industries that use the same skills, what it takes to get there, and a prompt to dig deeper.</p>
+  <label class="pivot-label" for="pivot-select">The work I've done</label>
+  <select id="pivot-select" class="pivot-select">
+    <option value="">Choose one…</option>
+    {% for p in site.data.pivots %}<option value="{{ p.id }}">{{ p.label }}</option>{% endfor %}
+  </select>
+  <div class="pivot-filter" role="group" aria-label="Show">
+    <button type="button" class="button pivot-tab is-on" data-type="all">All moves</button>
+    <button type="button" class="button pivot-tab" data-type="close">Closest moves</button>
+    <button type="button" class="button pivot-tab" data-type="side">Bigger moves</button>
+  </div>
+  <div id="pivot-results" aria-live="polite"></div>
+  <p class="pivot-note">These are starting points from a recruiter's view, not guarantees. Check job postings near you before you commit to training.</p>
+</section>
+
+<script>
+(function () {
+  var DATA = {{ site.data.pivots | jsonify }};
+  var sel = document.getElementById("pivot-select");
+  var out = document.getElementById("pivot-results");
+  var tabs = document.querySelectorAll(".pivot-tab");
+  var type = "all";
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+
+  function prompt(p, m) {
+    return "Act as a career transition coach and an experienced recruiter. I'm moving from " + p.label.toLowerCase() +
+      " work into " + m.role.toLowerCase() + ".\n\nMy skills include: " + p.skills.join(", ").toLowerCase() +
+      ".\nMore about my experience: [DESCRIBE YOUR LAST TWO JOBS AND RESULTS]\nWhere I live: [CITY OR REGION]\n\n" +
+      "1. Tell me honestly how realistic this move is for me, and what employers will want to see.\n" +
+      "2. List the skills I already have that carry over, and the gaps I need to close.\n" +
+      "3. Give me the fastest, cheapest way to close each gap.\n" +
+      "4. Write a 3-sentence pivot story I can use on my resume, LinkedIn, and in interviews.\n" +
+      "5. Tell me what job titles to search for near me.\n\nDon't invent experience. Ask me for anything you need.";
+  }
+
+  function render() {
+    var p = DATA.filter(function (x) { return x.id === sel.value; })[0];
+    if (!p) { out.innerHTML = ""; return; }
+    var moves = p.moves.filter(function (m) { return type === "all" || m.type === type; });
+    var html = '<p class="pivot-skills"><strong>Skills that travel:</strong> ' + p.skills.map(function (s) { return '<span class="pivot-chip">' + esc(s) + "</span>"; }).join(" ") + "</p>";
+    html += '<div class="pivot-grid">' + moves.map(function (m, i) {
+      var id = "pv-" + p.id + "-" + i;
+      return '<article class="pivot-card">' +
+        '<p class="pivot-kind ' + m.type + '">' + (m.type === "close" ? "Closest move" : "Bigger move: side door") + "</p>" +
+        "<h3>" + esc(m.role) + "</h3>" +
+        "<p>" + esc(m.why) + "</p>" +
+        '<p class="pivot-meta"><strong>Bridge:</strong> ' + esc(m.bridge) + '<br><strong>Ready to apply:</strong> ' + esc(m.time) + "</p>" +
+        '<details><summary>AI prompt for this move</summary><div class="prompt-box"><div class="prompt-bar"><span class="prompt-label">Explore this move</span>' +
+        '<button type="button" class="copy-btn" data-copy="' + id + '">Copy prompt</button></div><pre id="' + id + '">' + esc(prompt(p, m)) + "</pre></div></details>" +
+        "</article>";
+    }).join("") + "</div>";
+    out.innerHTML = html;
+  }
+
+  sel.addEventListener("change", render);
+  tabs.forEach(function (t) {
+    t.addEventListener("click", function () {
+      tabs.forEach(function (x) { x.classList.remove("is-on"); });
+      t.classList.add("is-on"); type = t.getAttribute("data-type"); render();
+    });
+  });
+  out.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-copy]"); if (!b) return;
+    var text = document.getElementById(b.getAttribute("data-copy")).textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
+      b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy prompt"; }, 1800);
+    }, function () { b.textContent = "Select and copy"; });
+  });
+})();
+</script>

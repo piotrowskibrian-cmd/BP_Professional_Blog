@@ -552,3 +552,26 @@ body.home .signup { margin-top: 64px; }
 .library-soon { color: var(--muted); font-style: italic; margin: 0 0 8px; }
 .library-foot { margin-top: 48px; }
 @media (prefers-reduced-motion: reduce) { .library-card { transition: none; } }
+
+/* Skills-to-roles finder (Career Pivot Guide) */
+.pivot-finder { margin: 2.5em 0; padding: 28px 28px 20px; border: 2px solid var(--ink); border-radius: 12px; background: #fff; }
+.pivot-finder h2 { margin-top: 0; }
+.pivot-intro { color: var(--muted); }
+.pivot-label { display: block; font-weight: 700; color: var(--ink); margin: 18px 0 6px; }
+.pivot-select { width: 100%; max-width: 520px; padding: 12px 14px; font: inherit; border: 1px solid var(--hairline); border-radius: 10px; background: #fff; color: var(--text); }
+.pivot-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+.pivot-tab { padding: 8px 16px; font-size: 14px; }
+.pivot-tab.is-on { background: var(--ink); color: #fff; }
+.pivot-skills { margin: 18px 0 14px; line-height: 2.1; }
+.pivot-chip { display: inline-block; padding: 2px 12px; margin: 0 4px 0 0; border-radius: 999px; background: var(--wash); color: var(--ink); font-size: 14px; line-height: 1.8; }
+.pivot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.pivot-card { border: 1px solid var(--hairline); border-top: 4px solid var(--ink); border-radius: 8px; padding: 18px 18px 14px; }
+.pivot-card h3 { margin: 4px 0 8px; font-size: 1.15rem; }
+.pivot-card p { margin: 0 0 10px; }
+.pivot-kind { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.pivot-kind.close { color: var(--ink); }
+.pivot-meta { font-size: 14.5px; color: var(--muted); }
+.pivot-card details summary { cursor: pointer; font-weight: 600; color: var(--ink); margin: 4px 0 10px; }
+.pivot-card .prompt-box pre { font-size: 13px; max-height: 300px; }
+.pivot-note { font-size: 14px; color: var(--muted); margin-top: 18px; }
+@media print { .pivot-finder { display: none; } }
