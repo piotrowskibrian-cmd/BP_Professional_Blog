@@ -1,6 +1,7 @@
 ---
 title: The Offer Letter Career Pivot Guide
 layout: guide
+date: 2026-12-07 10:10:00 -0600
 permalink: /guides/career-pivot/
 description: Out of work and ready for something new? Find the skills that travel, the roles that are hiring, and how to sell a career change, with a free tool that shows where your experience fits.
 companion_url: /guides/job-search/

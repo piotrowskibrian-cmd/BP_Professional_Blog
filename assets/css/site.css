@@ -587,3 +587,7 @@ html { scroll-behavior: smooth; }
 .pivot-other { border: 1px solid var(--hairline); border-top: 4px solid var(--ink); border-radius: 8px; padding: 18px 20px 6px; margin-top: 16px; }
 .pivot-other h3 { margin-top: 0; }
 .pivot-other-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Publish and update dates, rights line */
+.guide-meta.guide-dates { margin-top: -18px; }
+.guide-rights { font-size: 13.5px; color: var(--muted); margin-top: 18px; }

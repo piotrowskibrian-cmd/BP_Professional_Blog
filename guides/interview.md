@@ -1,6 +1,7 @@
 ---
 title: The Offer Letter Interview Guide
 layout: guide
+date: 2026-12-07 08:00:00 -0600
 permalink: /guides/interview/
 launch_gated: true
 description: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer. Every step comes with a prompt you can copy.

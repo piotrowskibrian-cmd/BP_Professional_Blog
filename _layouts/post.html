@@ -4,7 +4,7 @@ body_class: desk
 ---
 <article class="sheet letter">
   <header class="letter-head">
-    <p class="dateline"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    <p class="dateline"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.last_modified_at %}<span class="dateline-updated"> · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time></span>{% endif %}
       {% if page.topics %}<span class="post-topics">{% for key in page.topics %}{% assign t = site.data.topics | where: "key", key | first %}{% if t %}<a href="{{ '/blog/' | relative_url }}?topic={{ t.key }}">{{ t.name }}</a>{% endif %}{% endfor %}</span>{% endif %}
     </p>
     <h1 class="letter-title">{{ page.title }}</h1>

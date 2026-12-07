@@ -1,6 +1,7 @@
 ---
 title: The Offer Letter Networking Guide
 layout: guide
+date: 2026-12-07 08:00:00 -0600
 permalink: /guides/networking/
 launch_gated: true
 description: Get in front of the right people on LinkedIn, at events, and through local groups, even if you hate networking. Comes with AI prompts and a free tracker.

@@ -9,6 +9,7 @@ body_class: desk guide-body
     <h1 class="guide-title">{{ page.title }}</h1>
     <p class="guide-lede">{{ page.description }}</p>
     <p class="guide-meta">By <a href="{{ '/about/' | relative_url }}" rel="author">Brian Piotrowski</a>, host of <em>Candidate Spotlight</em> · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</p>
+    {% if page.date %}<p class="guide-meta guide-dates">Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.last_modified_at %} · Last updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>{% endif %}</p>{% endif %}
     <p class="guide-actions">
       <button class="button button-light" type="button" onclick="window.print()">Save as PDF</button>
       {% if page.companion_url %}<a class="button button-light" href="{{ page.companion_url | relative_url }}">{{ page.companion_title }}</a>{% endif %}
@@ -31,7 +32,8 @@ body_class: desk guide-body
       <a class="button" href="{{ '/podcast/' | relative_url }}">Listen to Candidate Spotlight</a>
       <a class="button" href="mailto:{{ site.podcast.guest_email }}?subject=Candidate%20Spotlight%20guest">Be a guest on the show</a>
     </p>
-    <p class="guide-print-only">brianpiotrowski.com{{ page.url }}</p>
+    <p class="guide-rights">© {{ page.date | date: "%Y" }} Brian Piotrowski. Free to read, print, and share by link. If you quote or adapt it, please credit Brian Piotrowski and link to brianpiotrowski.com{{ page.url }}.</p>
+    <p class="guide-print-only">brianpiotrowski.com{{ page.url }}{% if page.date %} · Published {{ page.date | date: "%B %-d, %Y" }}{% if page.last_modified_at %} · Updated {{ page.last_modified_at | date: "%B %-d, %Y" }}{% endif %}{% endif %}</p>
   </footer>
 </article>
 <script>

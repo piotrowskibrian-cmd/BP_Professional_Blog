@@ -1,6 +1,7 @@
 ---
 title: The Offer Letter Resume Prep Guide
 layout: guide
+date: 2026-12-07 08:00:00 -0600
 permalink: /guides/resume/
 launch_gated: true
 description: Build a resume that gets the interview, from structure and results-driven bullets to tailoring, red flags, and LinkedIn. Every step comes with a prompt you can copy.

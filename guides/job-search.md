@@ -1,6 +1,7 @@
 ---
 title: The Offer Letter Job Search Guide
 layout: guide
+date: 2026-12-07 08:00:00 -0600
 permalink: /guides/job-search/
 launch_gated: true
 description: Find the right openings, use AI and job sites the smart way, and apply in a way that actually gets you in front of a person. Every step comes with a prompt you can copy.
