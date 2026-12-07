@@ -50,9 +50,22 @@ def text(el, tag):
     return (x.text or "").strip() if x is not None and x.text else ""
 
 
+def fix_href(m):
+    """Show notes sometimes link 'www.site.com' or 'name@site.com' with no scheme,
+    which browsers (and Google) treat as a page on this site. Make them absolute."""
+    q, url = m.group(1), m.group(2).strip()
+    if not re.match(r"(?i)^(https?:|mailto:|tel:|/|#)", url):
+        if "@" in url and "/" not in url:
+            url = "mailto:" + url
+        else:
+            url = "https://" + url
+    return f"href={q}{url}{q}"
+
+
 def clean_html(s):
     s = re.sub(r"<p>\s*(<br\s*/?>)?\s*</p>", "", s or "")
     s = re.sub(r"<(script|style|iframe)[^>]*>.*?</\1>", "", s, flags=re.S | re.I)
+    s = re.sub(r"""href=(["'])(.*?)\1""", fix_href, s)
     return s.strip()
 
 
@@ -86,6 +99,17 @@ def slugify(s):
     return s[:80].rstrip("-")
 
 
+# Old-site addresses Google still has that can't be derived from today's titles,
+# keyed by episode number (from Search Console's Not found report).
+OLD_BY_NUMBER = {
+    "3": ["from-design-tables-to-lng-pipelines-brian-hannigans-journey-candidate-spotlight"],
+    "4": ["from-college-projects-to-corporate-engineering-apollo-jones-candidate-spotlight"],
+    "6": ["5-from-tinkering-to-engineering-jose-perezs-journey-candidate-spotlight-6"],
+    "7": ["from-newsroom-to-nuclear-the-power-of-storytelling-with-dorothy-schneider-candid"],
+    "8": ["inside-the-work-of-a-stress-engineer-navigating-challenges-of-flight-candidate-s"],
+}
+
+
 def old_slugs(title):
     """Addresses the old site used for an episode: the full title as a slug,
     with and without the trailing episode number."""
@@ -94,8 +118,9 @@ def old_slugs(title):
     for variant in (re.sub(r"\s*#\s*\d+\s*$", "", t), t):
         s = re.sub(r"[\u2019'`]", "", variant.lower())
         s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-        if s and s not in out:
-            out.append(s)
+        for v in (s, s[:80].rstrip("-")):  # the old site cut addresses at 80 characters
+            if v and v not in out:
+                out.append(v)
     return out
 
 
@@ -192,7 +217,10 @@ def main():
             "url": f"/podcast/{slug}/",
         }
         show["episodes"].append(ep)
-        for old in old_slugs(title):
+        olds = old_slugs(title) + OLD_BY_NUMBER.get(str(num), [])
+        if num and slug.startswith(f"{num}-"):
+            olds.append(slug[len(num) + 1:])  # same address without the episode number
+        for old in olds:
             if old != slug and old not in used:
                 used.add(old)
                 with open(os.path.join(redir_dir, old + ".html"), "w", encoding="utf-8") as f:

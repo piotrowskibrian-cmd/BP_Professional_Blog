@@ -6,4 +6,13 @@ sitemap: false
 <p>That page isn't here. It may have moved when the site changed hosts.</p>
 <p><a href="{{ '/blog/' | relative_url }}">Browse all posts</a> or <a href="{{ '/' | relative_url }}">go to the home page</a>.</p>
 <p id="podcast-hint" hidden>Looking for a podcast episode? <a href="{{ '/podcast/' | relative_url }}">All Candidate Spotlight episodes are here.</a></p>
-<script>if (location.pathname.indexOf("/podcast/") === 0) document.getElementById("podcast-hint").hidden = false;</script>
+<script>
+  (function () {
+    var p = location.pathname;
+    if (p.indexOf("/podcast/") !== 0) return;
+    // A link like /podcast/<episode>/www.example.com came from a show note: go to the episode.
+    var parts = p.split("/").filter(Boolean);
+    if (parts.length > 2) { location.replace("/podcast/" + parts[1] + "/"); return; }
+    document.getElementById("podcast-hint").hidden = false;
+  })();
+</script>
