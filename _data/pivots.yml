@@ -15,10 +15,10 @@
   label: Accountant
   skills: [Financial reporting, Month-end close, Budgets and forecasts, Audits and compliance, ERP and accounting systems, Attention to detail]
   moves:
-    - {role: Project or cost accountant at a construction or engineering firm, type: close, why: "These firms need people who can track costs job by job.", bridge: "Learn the basics of construction contracts and job costing.", time: 0-3 months}
+    - {role: Accountant at a construction or engineering firm, type: close, why: "Start in the work you know, like billing, payables, or general accounting. Job costing and project accounting come later, from the inside.", bridge: "Learn the basics of construction contracts and job costing.", time: 0-3 months}
     - {role: Health care finance or revenue cycle, type: close, why: "Health care is the biggest source of projected job growth.", bridge: "Learn the basics of medical billing and payers.", time: 0-3 months}
     - {role: Cost accountant at a manufacturer, type: close, why: "Manufacturing has added jobs since its low point in December 2025.", bridge: "None. Emphasize inventory and cost work.", time: Now}
-    - {role: Project controls analyst or cost estimator, type: side, why: "Your side door into engineering and construction.", bridge: "Scheduling software like Primavera P6, or an estimating course.", time: 2-6 months}
+    - {role: Project controls analyst or cost estimator, type: side, why: "A longer path into engineering and construction. It helps a lot to work in the industry first.", bridge: "Scheduling software like Primavera P6, or an estimating course.", time: 2-6 months}
     - {role: Financial planning and analysis (FP&A), type: side, why: "Moves you from recording numbers to shaping decisions.", bridge: "Advanced Excel or Power BI. A CMA if postings ask for it.", time: 1-6 months}
 - id: analyst
   label: Business, data, marketing, or operations analyst
@@ -102,7 +102,7 @@
   label: Sales
   skills: [Building relationships, Handling objections, Hitting targets, Negotiating, Presenting]
   moves:
-    - {role: Sales in a growing industry like construction products, energy, or health care, type: close, why: "Same skills, products people are still buying.", bridge: "Learn the product and the buyer.", time: Now}
+    - {role: Selling a different product to the same buyers you know, type: close, why: "Your buyer relationships are what you really sell. An HR tech seller moves best within HR, and a pharma rep within health care.", bridge: "Learn the new product.", time: Now}
     - {role: Recruiter, type: side, why: "Recruiting is selling a job to people who aren't looking.", bridge: "None. Show your numbers.", time: Now}
     - {role: Customer success or account manager, type: close, why: "Keeping and growing customers you already won.", bridge: "None to start.", time: Now}
 - id: trades
