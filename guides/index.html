@@ -11,6 +11,10 @@ description: Free, practical guides from Brian Piotrowski for job seekers, hirin
     <p class="guide-eyebrow">The Offer Letter · Free guides</p>
     <h1 class="page-title">Guides</h1>
     <p class="section-lede">Practical, step-by-step playbooks from 15+ years in talent acquisition. Each one comes with AI prompts you can copy and use today.</p>
+    <nav class="library-jump" aria-label="Jump to a section">
+      <span class="library-jump-label">Jump to:</span>
+      {% for group in site.data.guides %}<a class="library-jump-link" href="#{{ group.key }}">{{ group.audience }}<span class="library-jump-count">{% if group.guides.size > 0 %}{{ group.guides.size }}{% else %}Soon{% endif %}</span></a>{% endfor %}
+    </nav>
   </header>
 
   {% for group in site.data.guides %}

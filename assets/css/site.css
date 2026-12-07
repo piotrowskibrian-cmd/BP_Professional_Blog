@@ -549,6 +549,14 @@ body.home .signup { margin-top: 64px; }
 .library-card-summary { color: var(--muted); font-size: 15.5px; }
 .library-card-meta { margin-top: auto; padding-top: 6px; font-weight: 700; font-size: 14.5px; color: var(--ink); }
 .library-card:hover .library-card-meta { text-decoration: underline; text-underline-offset: 3px; }
+.library-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 22px 0 0; }
+.library-jump-label { font-weight: 700; color: var(--muted); font-size: 14.5px; margin-right: 2px; }
+.library-jump-link { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); background: var(--paper); font-weight: 700; font-size: 15px; text-decoration: none; }
+.library-jump-link:hover, .library-jump-link:focus-visible { background: var(--ink); color: #fff; }
+.library-jump-count { font-size: 12.5px; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--wash); color: var(--ink); }
+.library-group { scroll-margin-top: 24px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .library-soon { color: var(--muted); font-style: italic; margin: 0 0 8px; }
 .library-foot { margin-top: 48px; }
 @media (prefers-reduced-motion: reduce) { .library-card { transition: none; } }
