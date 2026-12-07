@@ -5,7 +5,9 @@
   <select id="pivot-select" class="pivot-select">
     <option value="">Choose one…</option>
     {% for p in site.data.pivots %}<option value="{{ p.id }}">{{ p.label }}</option>{% endfor %}
+    <option value="other">My work isn't listed</option>
   </select>
+  <p class="pivot-missing" id="pivot-missing">Don't see your line of work? <a href="mailto:{{ site.email }}?subject=Career%20Pivot%20Guide%3A%20please%20add%20my%20profession">Email me</a> or <a href="{{ site.linkedin }}" target="_blank" rel="noopener">message me on LinkedIn</a> with what you do, and I'll build it out.</p>
   <div class="pivot-filter" role="group" aria-label="Show">
     <button type="button" class="button pivot-tab is-on" data-type="all">All moves</button>
     <button type="button" class="button pivot-tab" data-type="close">Closest moves</button>
@@ -38,6 +40,13 @@
 
   function render() {
     var p = DATA.filter(function (x) { return x.id === sel.value; })[0];
+    if (sel.value === "other") {
+      out.innerHTML = '<div class="pivot-other"><h3>Let\'s add yours</h3><p>Tell me your job title, what you did day to day, and the kind of work you\'re curious about. I\'ll add your profession to this tool.</p>' +
+        '<p class="pivot-other-actions"><a class="button" href="mailto:{{ site.email }}?subject=Career%20Pivot%20Guide%3A%20please%20add%20my%20profession">Email me</a> ' +
+        '<a class="button" href="{{ site.linkedin }}" target="_blank" rel="noopener">Message me on LinkedIn</a></p>' +
+        '<p>In the meantime, Steps 1 through 3 of this guide and their AI prompts will help you map your skills on your own.</p></div>';
+      return;
+    }
     if (!p) { out.innerHTML = ""; return; }
     var moves = p.moves.filter(function (m) { return type === "all" || m.type === type; });
     var html = '<p class="pivot-skills"><strong>Skills that travel:</strong> ' + p.skills.map(function (s) { return '<span class="pivot-chip">' + esc(s) + "</span>"; }).join(" ") + "</p>";
