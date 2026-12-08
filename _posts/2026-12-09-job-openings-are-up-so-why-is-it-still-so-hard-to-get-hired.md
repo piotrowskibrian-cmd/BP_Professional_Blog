@@ -16,7 +16,7 @@ Layoffs are part of it. Employers announced 75,321 job cuts in November, the mos
 
 What about the unemployment rate? It dropped a tenth, from 4.1% to 4.0%, in the same month the economy lost 6,000 jobs. That sounds like good news, but it isn't. Fewer people were working or looking for work, and labor force participation slipped from 61.9% to 61.8% ([BLS](https://www.bls.gov/news.release/empsit.nr0.htm)). When people stop looking, they stop being counted as unemployed.
 
-So why does it still feel so hard to get hired? Because the jobs are concentrated in a few industries, managers are slow to commit, and the bar has moved.
+So why does it still feel so hard to get hired? Because the jobs are concentrated in a few industries, employers across the country are slow to commit, and the bar has moved.
 
 **Where the openings are**
 
@@ -45,9 +45,9 @@ That demand doesn't stop at the data center. It pulls in the engineers who desig
 
 **Why it still feels hard**
 
-With layoffs rising, there should be more good people on the market, and openings are up. So why aren't more of them getting hired? My best read, from the recruiter's chair: hiring managers are cautious, they want senior talent, and the bar is higher than it's been in years. Here's what the data shows.
+With layoffs rising, there should be more good people on the market, and openings are up. So why aren't more of them getting hired? The national data points to three things: employers are slow to commit, they want senior talent, and the bar is higher than it's been in years.
 
-**1. Managers are cautious.** Employers hired 5.4 million people in October, about the same as the month before ([BLS](https://www.bls.gov/news.release/jolts.htm)). Some of the growth in postings is jobs staying open longer, not more jobs being filled. Then in November, the economy lost jobs. Companies are posting, but they're slow to commit. LinkedIn sees the same thing: as of August, the rate of people starting new jobs was 25% below its pre-pandemic pace ([LinkedIn](https://economicgraph.linkedin.com/workforce-data/reports/linkedin-workforce-report-september-2026)). And brand-new postings on Indeed were flat with pre-pandemic levels through the first half of the year ([Indeed Hiring Lab](https://hiringlab.indeed.com/?p=20757)). Total postings are up because jobs are staying open longer, not because companies are opening more of them.
+**1. Employers are slow to commit.** Employers hired 5.4 million people in October, about the same as the month before ([BLS](https://www.bls.gov/news.release/jolts.htm)). Some of the growth in postings is jobs staying open longer, not more jobs being filled. Then in November, the economy lost jobs. Companies are posting, but they're slow to commit. LinkedIn sees the same thing: as of August, the rate of people starting new jobs was 25% below its pre-pandemic pace ([LinkedIn](https://economicgraph.linkedin.com/workforce-data/reports/linkedin-workforce-report-september-2026)). And brand-new postings on Indeed were flat with pre-pandemic levels through the first half of the year ([Indeed Hiring Lab](https://hiringlab.indeed.com/?p=20757)). Total postings are up because jobs are staying open longer, not because companies are opening more of them.
 
 **2. Everyone's job hugging.** People are holding on to the jobs they have, because finding the next one feels too risky. The quit rate is 2.1%, down from a 3% peak during the Great Resignation and below the 2.3% of a normal, pre-pandemic market in 2019, even though more employees say they're unhappy with their career opportunities ([Indeed Hiring Lab](https://hiringlab.indeed.com/2026/11/18/a-restless-labor-market/)). When fewer people leave, fewer seats open up behind them. The result: 27.6% of unemployed people have been looking for six months or longer, the highest share since 1950 outside of the years right after a recession.
 
