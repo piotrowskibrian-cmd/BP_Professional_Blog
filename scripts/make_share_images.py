@@ -5,7 +5,8 @@ SER=lambda s: ImageFont.truetype(N+'expo-google-fonts-cormorant-garamond-0.4.1/7
 SB=lambda s: ImageFont.truetype(N+'expo-google-fonts-manrope-0.4.3/700Bold/Manrope_700Bold.ttf',s)
 SM=lambda s: ImageFont.truetype(N+'expo-google-fonts-manrope-0.4.3/500Medium/Manrope_500Medium.ttf',s)
 NAVY=(31,58,95); CREAM=(255,249,238); GRAY=(90,96,112); GLOW=(239,227,204)
-logo=Image.open('/root/cards/logo.png').convert('RGBA')
+import numpy as np
+_src=Image.open('/home/claude/bp_professional_blog/assets/images/offer-letter-logo.png').convert('RGB'); _a=np.array(_src).astype(int); _bg=_a[5,5]; _al=np.clip((np.abs(_a-_bg).sum(2)-12)*255/30,0,255).astype(np.uint8); _ys,_xs=np.where(_al>150); logo=Image.fromarray(np.dstack([_a.astype(np.uint8),_al]),'RGBA').crop((_xs.min()-6,_ys.min()-6,_xs.max()+7,_ys.max()+7))
 def wrap(d,text,font,maxw):
     words=text.split(); lines=[]; cur=''
     for w in words:
@@ -17,7 +18,7 @@ def card(path,eyebrow,title,sub,url):
     W,H=1200,627; im=Image.new('RGB',(W,H),CREAM); d=ImageDraw.Draw(im)
     d.rectangle([0,0,W,12],fill=NAVY)
     # logo panel right
-    lh=430; lw=int(lh*logo.width/logo.height); lx=W-lw-60; ly=(H-lh)//2+6
+    lh=400; lw=int(lh*logo.width/logo.height); lx=W-lw-60; ly=(H-lh)//2+6
     im.paste(logo.resize((lw,lh),Image.LANCZOS),(lx,ly),logo.resize((lw,lh),Image.LANCZOS))
     L=70; maxw=lx-L-50
     d.text((L,78),eyebrow,font=SB(22),fill=GRAY,spacing=4)
