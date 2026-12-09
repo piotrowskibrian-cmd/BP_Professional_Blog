@@ -7,6 +7,7 @@ launch_gated: true
 description: Find the right openings, use AI and job sites the smart way, and apply in a way that actually gets you in front of a person. Every step comes with a prompt you can copy.
 companion_url: /guides/networking/
 companion_title: Networking Guide
+image: /assets/images/share/job-search.jpg
 ---
 
 ## Start here

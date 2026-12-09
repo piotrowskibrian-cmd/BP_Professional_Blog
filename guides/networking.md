@@ -7,6 +7,7 @@ launch_gated: true
 description: Get in front of the right people on LinkedIn, at events, and through local groups, even if you hate networking. Comes with AI prompts and a free tracker.
 companion_url: /guides/job-search/
 companion_title: Job Search Guide
+image: /assets/images/share/networking.jpg
 ---
 
 ## Start here

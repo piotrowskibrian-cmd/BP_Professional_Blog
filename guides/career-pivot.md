@@ -6,6 +6,7 @@ permalink: /guides/career-pivot/
 description: Out of work and ready for something new? Find the skills that travel, the roles that are hiring, and how to sell a career change, with a free tool that shows where your experience fits.
 companion_url: /guides/job-search/
 companion_title: Job Search Guide
+image: /assets/images/share/career-pivot.jpg
 ---
 
 ## Start here
