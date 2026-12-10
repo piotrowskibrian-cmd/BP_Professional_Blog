@@ -2,7 +2,7 @@
 title: "Job Openings Are Up. So Why Is It Still So Hard to Get Hired?"
 date: 2026-12-09 10:00:00 -0600
 description: "Employers had 7.7 million open jobs in October, yet the economy lost jobs in November. The openings are there. The hiring isn't. Here's where the jobs are, and why it still feels so hard."
-image: "/assets/images/blog/job-openings-are-up-so-why-is-it-still-so-hard-to-get-hired/01.jpg"
+image: "/assets/images/blog/job-openings-are-up-so-why-is-it-still-so-hard-to-get-hired/cover.jpg"
 topics: [market, job-search]
 ---
 
