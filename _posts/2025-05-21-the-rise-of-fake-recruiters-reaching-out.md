@@ -10,7 +10,7 @@ topics: [job-search]
 
 The other day, I got a message on LinkedIn from a recruiter and right away, something felt off. It was well-written but there were several red flags. I wanted to share the message and walk through what made me pause:
 
-![]({{ '/assets/images/blog/the-rise-of-fake-recruiters-reaching-out/02.jpg' | relative_url }})
+![A LinkedIn message titled "Open to New Opportunities?" from a self-described recruiter who helps tech and finance companies build teams and asks permission to share opportunities, with "Yes, interested" and "No thanks" reply buttons. The sender's name is blurred.]({{ '/assets/images/blog/the-rise-of-fake-recruiters-reaching-out/02.jpg' | relative_url }})
 
 🚩 **#1: Barely Any Connections**  
 This recruiter claimed 10 years of experience, but only had 69 LinkedIn connections. That’s highly unusual as most recruiters will connect with anyone.

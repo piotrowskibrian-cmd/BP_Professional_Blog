@@ -3,6 +3,7 @@ title: "A One-Engine Market: What It Means for AEC Talent"
 date: 2026-12-01 06:00:00 -0600
 description: "If you've felt like the AEC market is booming and stalling at the same time, you're not wrong. It's doing both. Here's what that means for hiring heading into 2027."
 image: "/assets/images/blog/a-one-engine-market-what-it-means-for-aec-talent/01.jpg"
+image_alt: "Bar chart of construction spending in September 2026 compared with a year earlier: data centers up 90%, power up 12%, all construction down 2.7%, other nonresidential down 8.2%, offices down 8.4%, and manufacturing down 18%. Source: KPMG analysis of U.S. Census data."
 topics: [market, leadership]
 ---
 

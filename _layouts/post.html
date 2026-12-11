@@ -12,7 +12,7 @@ body_class: desk
   </header>
   {% if page.image %}
   <figure class="letter-hero">
-    <img src="{{ page.image | relative_url }}" alt="" loading="eager">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" loading="eager">
   </figure>
   {% endif %}
   <div class="prose">
