@@ -16,4 +16,6 @@ Before the episode is published, I'll send you the full video and short clips by
 
 There's no payment for being a guest, and taking part doesn't create a job offer or any obligation for either of us. Please don't share anything confidential from a current or past employer.
 
+If you work for a company, you're sharing your own views, not your employer's. Please check any rules your employer has about speaking publicly or on podcasts before we record.
+
 If you'd like a recording to stay private, tell me before we start.
