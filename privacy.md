@@ -4,7 +4,7 @@ permalink: /privacy/
 description: How brianpiotrowski.com handles your information, including what analytics it uses.
 ---
 
-*Last updated November 30, 2026*
+*Last updated December 10, 2026*
 
 This site is the personal blog and podcast home of Brian Piotrowski. I keep it simple, and that includes how I handle your information.
 
@@ -12,13 +12,15 @@ This site is the personal blog and podcast home of Brian Piotrowski. I keep it s
 
 - **Your email address, if you subscribe to the newsletter.** Sign-ups are handled by [Buttondown](https://buttondown.com/legal/privacy), which stores your address and sends the newsletter for me. Buttondown's own privacy policy explains how it handles subscriber data.
 - **Anything you send me directly,** like an email.
+- **If you're a podcast guest:** your name, photo, job title, the recording of our conversation, and anything you share for the episode. I publish the edited episode and short clips, as described in the [guest release](/guest-release/) you agree to.
+- **If I mail you a thank-you:** your name and mailing address. I use it only to mail the package, never share it, and delete it once it ships.
 
 ## Analytics
 
 I use **Google Analytics** to see which posts and episodes people read and listen to, so I can make more of what's useful. It uses cookies to count visits and records things like the pages you view, roughly where you are (city or region), your type of device and how you found the site. It also counts podcast plays, clicks to listening apps and newsletter sign-ups. It doesn't tell me who you are, and Google Analytics doesn't store your IP address.
 
 - **Advertising features are turned off,** so this data isn't used for ads or shared for ad targeting.
-- **If you're in the EU, the UK or Switzerland,** no analytics cookies are set on your device.
+- **If you're in the EU, the UK, Switzerland or Quebec,** no analytics cookies are set on your device.
 - **To opt out anywhere,** block cookies in your browser or install [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## What I don't do
