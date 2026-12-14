@@ -1093,7 +1093,7 @@ description: Finds and reviews candidates for an open role using the
 6. Stop there. Don't draft messages or contact anyone unless I ask.
 ```
 
-Other skills worth writing: **calibration-review** (turn the hiring manager's yes, no, and maybe reasons into an updated brief), **write-outreach** (a first message and three follow-ups from the brief's proof points), and **prep-call** (an opener, pitch, questions, and voicemail).
+Other skills worth writing: **calibration-review** (turn the hiring manager's yes, no, and maybe reasons into an updated brief), **write-outreach** (a first message and three follow-ups from the brief's proof points), **prep-call** (an opener, pitch, questions, and voicemail), **screen-prep** (paste a resume and get a full screening plan built from the role brief), and **candidate-summary** (turn screening notes into a one-page summary for the hiring manager).
 
 ### Using them in the tool your company approves
 
@@ -1109,7 +1109,7 @@ Other skills worth writing: **calibration-review** (turn the hiring manager's ye
 - **Keep candidate data out of the files.** The files hold how you work, not who you found. Shortlists go in your ATS or tracker.
 - **Date your files** and keep the old versions, so you can see what changed when results change.
 
-**Free download:** the [Recruiting Agent Starter Kit](/assets/downloads/offer-letter-recruiting-agent-starter-kit.zip) (a .zip file) has AGENTS.md, a role brief template, and four ready-to-edit skills.
+**Free download:** the [Recruiting Agent Starter Kit](/assets/downloads/offer-letter-recruiting-agent-starter-kit.zip) (a .zip file) has AGENTS.md, a role brief template, and six ready-to-edit skills, including screen-prep, which turns a pasted resume into a full screening plan.
 
 **AI prompt: Write your own AGENTS.md**
 
