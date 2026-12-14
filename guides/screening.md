@@ -468,7 +468,7 @@ The free [Screening Kit](/assets/downloads/offer-letter-screening-kit.docx) has 
 
 If your company approves an AI agent, set it up once and it will prep every screen the same way. Save the job description and your intake summary as the role brief, then paste or upload a candidate's resume and ask: "Prep my screen for this candidate." It comes back with the evidence check for each must-have, questions about their career story, motivation and decision questions, the money conversation, identity checks, and a blank candidate summary for after the call.
 
-The free [Recruiting Agent Starter Kit](/assets/downloads/offer-letter-recruiting-agent-starter-kit.zip) includes two skills for this: **screen-prep** and **candidate-summary**. Both have the rules from this guide built in: no salary history questions, nothing about protected traits, guesses marked as guesses, and you make every decision about who moves forward. [The Offer Letter Sourcing Guide](/guides/sourcing/) explains how agent instruction files and skills work.
+The free [Recruiting Agent Starter Kit](/assets/downloads/offer-letter-recruiting-agent-starter-kit.zip) includes skills for this: **screen-prep** and **candidate-summary**, plus **fraud-signals** and **no-ghosting**, which finds anyone waiting on an update from you and drafts it. Both have the rules from this guide built in: no salary history questions, nothing about protected traits, guesses marked as guesses, and you make every decision about who moves forward. [The Offer Letter Sourcing Guide](/guides/sourcing/) explains how agent instruction files and skills work.
 
 ## Ground rules
 
