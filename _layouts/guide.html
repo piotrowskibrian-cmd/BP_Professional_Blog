@@ -56,14 +56,16 @@ body_class: desk guide-body
     var bar = document.createElement('div'); bar.className = 'prompt-bar';
     var label = document.createElement('span'); label.className = 'prompt-label';
     var prev = wrap.previousElementSibling;
-    var name = prev && /^AI prompt:/i.test(prev.textContent.trim()) ? prev.textContent.trim() : 'AI prompt';
+    var isPrompt = prev && /^AI prompt:/i.test(prev.textContent.trim());
+    var name = isPrompt ? prev.textContent.trim() : {{ page.code_label | default: 'AI prompt' | jsonify }};
+    var btnText = (isPrompt || name === 'AI prompt') ? 'Copy prompt' : 'Copy';
     if (prev && name !== 'AI prompt') prev.remove();
     label.textContent = name;
-    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'copy-btn'; btn.textContent = 'Copy prompt';
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'copy-btn'; btn.textContent = btnText;
     btn.addEventListener('click', function () {
       var text = pre.innerText.trim();
       (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () {
-        btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy prompt'; }, 1800);
+        btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = btnText; }, 1800);
         if (window.track) track('guide_prompt_copy', { prompt: name, page_path: location.pathname });
       }, function () { btn.textContent = 'Select the text to copy'; });
     });
