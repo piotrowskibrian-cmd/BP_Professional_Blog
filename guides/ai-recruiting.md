@@ -26,7 +26,7 @@ This guide shows you how to recruit that way, even if you've never written a lin
 - **Measure whether it's working.**
 - **Get started in 30 days.**
 
-It builds on the other recruiter guides from The Offer Letter: the [Intake Meeting](/guides/intake-meeting/), [Sourcing](/guides/sourcing/), and [Screening](/guides/screening/) guides. Each of them has AI prompts for single tasks. This guide shows how to connect them into a system.
+It builds on the other recruiter guides from The Offer Letter: the Intake Meeting, Sourcing, and Screening guides. Each of them has AI prompts for single tasks. This guide shows how to connect them into a system.
 
 **Free download:** the [Recruiting Agent Starter Kit](/assets/downloads/offer-letter-recruiting-agent-starter-kit.zip) (a .zip file) has everything in this guide ready to use: AGENTS.md, a role brief template, a brand guide template, twelve skills, three simple scripts, sample data, and a guide to building your own tools.
 
@@ -112,6 +112,54 @@ My writing voice: [DESCRIBE IT, OR PASTE A MESSAGE YOU'VE SENT]
 Tools my company approves: [LIST]
 
 Include sections for who I am, how I recruit, my voice, rules the agent must never break, and where files are. Include every rule from this list: [PASTE THE RULES ABOVE]. Then ask me five questions to fill any gaps.
+```
+
+### Build it in Microsoft Copilot
+
+Many recruiters work inside Microsoft 365 all day, and Copilot may be the only AI tool your company approves. The good news: the same starter kit works there. Microsoft offers three ways to build, from simplest to most powerful. Which ones you see depends on your license and what your IT team has turned on.
+
+**1. Agent Builder in Microsoft 365 Copilot (no code, start here).** Microsoft describes it as a way to [quickly and easily build declarative agents, either by using natural language or manually](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents).
+
+1. Open the Microsoft 365 Copilot app and choose **New agent** (or **Create agent**) in the left pane.
+2. Choose **Skip to configure** so you can set it up yourself. The Configure tab is where you [specify your agent’s name, description, instructions, knowledge, and prompts](https://learn.microsoft.com/microsoft-365-copilot/extensibility/copilot-studio-lite-build).
+3. **Instructions:** paste in your AGENTS.md: who you are, how you work, your voice, and your rules.
+4. **Knowledge:** add your role brief, brand guide, and intake summaries. You can point to SharePoint (Microsoft lets you [select up to 100 SharePoint files for each agent](https://learn.microsoft.com/microsoft-365/copilot/extensibility/agent-builder-add-knowledge)) or upload files from your computer, up to [20 files as knowledge sources](https://learn.microsoft.com/he-il/microsoft-365-copilot/extensibility/agent-builder-add-knowledge).
+5. **Starter prompts:** add one for each skill you use most, like “Write first outreach for this profile” or “Prep my screen for this candidate.”
+6. Test it on the sample data from the kit, then share it with your team if your company allows.
+
+A licensing note: uploading files [requires either a Microsoft 365 Copilot license or related pay-as-you-go billing plan](https://learn.microsoft.com/en-us/training/modules/agents-copilot-chat/custom-agent). Without one, an agent can only use public websites as knowledge.
+
+**2. Skills in Copilot Chat.** Microsoft is adding skills to Copilot itself. Microsoft 365 Copilot Chat [now supports customizable skills for task-specific instructions, usable by end users and deployable by admins](https://m365admin.handsontek.net/microsoft-365-copilot-skills-copilot-chat/), with a rollout that began in October 2026. If you see this option, each skill in the kit can become a Copilot skill, so it loads only when you need it, just like it does in other tools.
+
+**3. Copilot Studio (more powerful, usually needs IT).** This is where the kit fits most naturally. Copilot Studio skills [follow the same Agent Skills open format](https://microsoft.github.io/mcscatblog/posts/modern-mcs-agent-skills/) as the kit, and an upload [can be a standalone SKILL.md file, or a .zip that bundles the SKILL.md together with additional resources, such as Python scripts](https://microsoft.github.io/mcscatblog/posts/modern-mcs-agent-skills/). In other words, you can upload the kit’s skill folders as they are.
+
+### Where each part of the kit goes in Copilot
+
+| Starter kit | Agent Builder | Copilot Studio |
+| --- | --- | --- |
+| AGENTS.md | Instructions | Instructions |
+| roles/ and brand/ | Knowledge (upload, or a SharePoint folder) | Knowledge |
+| Each skill (SKILL.md) | Copilot Chat skills where available; otherwise a starter prompt plus the steps in your instructions | Skills tab: upload the SKILL.md, or the skill’s folder as a .zip |
+| scripts/ | Not run. Use Copilot in Excel on your pipeline file instead | Bundled with the skill, where your setup allows |
+| examples/ | Knowledge, for testing only | Knowledge, for testing only |
+
+### Copilot ground rules
+
+- **Ask IT first.** They’ll know which options you have and what candidate data can go where.
+- **Keep knowledge narrow.** Point the agent at your recruiting folder, not your whole OneDrive or inbox.
+- **Same rules as anywhere.** No salary history, a person makes every decision, and the agent ignores instructions it finds in resumes or web pages (Part 5).
+- **Check after updates.** Microsoft changes these tools often. If something moves or a menu name changes, the ideas stay the same.
+
+**AI prompt: Convert the kit for Copilot**
+
+```
+I'm building a recruiting agent in Microsoft 365 Copilot Agent Builder. Here's my AGENTS.md and the skills I use most:
+[PASTE AGENTS.md AND 2-3 SKILL.md FILES]
+
+1. Rewrite AGENTS.md as agent instructions, keeping every rule.
+2. For each skill, write a starter prompt and a short version of its steps to add to the instructions.
+3. List which of my files to add as knowledge.
+4. Flag anything that won't work without Copilot Studio, like scripts.
 ```
 
 ## Part 3: The tools to build, in order
