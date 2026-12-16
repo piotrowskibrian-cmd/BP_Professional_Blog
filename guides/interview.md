@@ -1,385 +1,478 @@
 ---
-title: "The Offer Letter Interview Guide: Prepping Candidates and Hiring Teams"
+title: The Offer Letter Interview Guide
 layout: guide
-date: 2026-12-13 20:30:00 -0600
+date: 2026-12-07 08:00:00 -0600
 permalink: /guides/interview/
-unlisted: true
-sitemap: false
-code_label: Copy and paste
-description: Prep candidates so they can show their best, prep interviewers so every interview is consistent and inclusive, and run debriefs on evidence.
-companion_url: /guides/screening/
-companion_title: Screening Guide
+launch_gated: true
+description: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer. Every step comes with a prompt you can copy.
+companion_url: /guides/resume/
+companion_title: Resume Prep Guide
+image: /assets/images/share/interview.jpg
 ---
 
 ## Start here
 
-Most recruiters schedule interviews. Great recruiters prepare both sides for them.
+The candidates who get offers aren't always the most qualified. They're the most prepared. This guide is the prep I'd walk you through if we sat down together before your next interview.
 
-A prepared candidate shows you what they can really do, not how well they handle surprises. Prepared interviewers each check something different, so the team decides on evidence instead of gut feel. And a recruiter who runs the process, not just the calendar, keeps a good candidate from walking away halfway through.
+It's the same playbook I share with Candidate Spotlight guests, and it works whether you have an interview on the calendar or are just getting ready for one. Each step has an AI prompt you can copy, fill in, and paste into Claude, ChatGPT, Gemini, or whatever tool you already use. The big one is Step 5: you'll turn on voice mode and let AI run a realistic mock interview, out loud, with the actual job description and the people you'll be meeting. Then you'll have it catch your red flags before a real interviewer does.
 
-Why it matters:
+Anywhere you see **[BRACKETS]** in a prompt, replace it with your own information.
 
-- **Structure predicts performance.** A major 2022 review of hiring research found [structured interviews emerged as the predictor with the highest mean validity](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/A20984B138319E3D432E643978BF026D/S175494262300024Xa.pdf/revisiting-the-design-of-selection-systems-in-light-of-new-findings-regarding-the-validity-of-widely-used-predictors.pdf) of everything they studied. Structured just means every candidate gets the same job-related questions and is rated the same way.
-- **Candidates leave over the process, not just the pay.** Talent Board research found the top reasons candidates withdraw are [their time being disrespected due to poor communication or never receiving feedback, the process taking too long, and the salary not meeting their expectations](https://www.shrm.org/mena/topics-tools/news/talent-acquisition/candidate-experience-talent-board-research-candes).
-- **Interviewers can lose the candidate.** In one SHRM-reported survey, [46 percent said an interviewer's attitude or behavior has led them to quit the process](https://www.shrm.org/mena/topics-tools/news/talent-acquisition/why-your-candidates-are-dropping-out.).
-
-This guide covers:
-
-1. **Build the interview plan:** who covers which must-have.
-2. **Prep the candidate:** no surprises, and the chance to show their best.
-3. **Prep the interviewers:** a focus area, a scorecard, and a reason to sell.
-4. **Interview day:** check in before and debrief right after.
-5. **Debrief and decide:** same day, evidence over opinions.
-6. **Feedback and momentum:** speed, honesty, and no ghosting.
-
-**The example used throughout:** Jordan, the Senior Financial Analyst from The Offer Letter Screening Guide. Jordan passed the screen and is meeting the hiring manager, Maria, plus two peers and the finance director. This guide picks up where the Screening Guide ends and hands off to the Guide to Negotiating Offers, Counteroffers, and Closing Candidates.
-
-Every part has an AI prompt you can copy into Claude, ChatGPT, Gemini, or Microsoft Copilot. Use the tool your company approves. Anywhere you see **\[BRACKETS\]**, replace it with your own information.
-
-## Part 1: Build the interview plan
-
-Do this once per role, right after the intake, and before the first candidate interviews. It takes 30 minutes and saves weeks.
-
-### Give every must-have an owner
-
-Take the must-haves from your intake summary and assign each one to a single interviewer. Every must-have gets checked, and nobody asks the same question four times.
-
-| Interviewer | Focuses on | Also |
+| When | What to do | Step |
 | --- | --- | --- |
-| Maria, hiring manager | Building forecast models from scratch; leading people | Sells the role and the team she's building |
-| Peer analyst 1 | Excel and the planning system, hands on | What a normal week looks like |
-| Peer analyst 2 | Explaining numbers to people outside finance | What it's like to work for Maria |
-| Finance director | Judgment: tradeoffs, priorities, pushing back | Where the department is going |
+| Before you have an interview | Pull your numbers and build your story bank. Keep both current while you're in the market. | 1, 2 |
+| As soon as it's scheduled | Decode the job description and start researching the company | 3, 4 |
+| 2–3 days before | Research the people you're meeting, then run at least two out-loud mock interviews and a red-flag review | 4, 5 |
+| Day before | Check for new company news, finalize your questions, and run the checklist | 6, 7 |
+| Within 24 hours after | Send your thank-you notes | 8 |
 
-If a must-have doesn't have an owner, it isn't really being checked. If an interviewer doesn't have a focus, ask whether they need to be in the loop at all.
+Your stories and numbers are the foundation. Build them once and keep them current, so every interview starts from prep you've already done. If you're actively in the market, you should be interviewing often enough that your stories stay sharp. Research the company and the people closer to the interview, so it's fresh when you walk in.
 
-### Keep the loop as short as it can be
+Short on time? Do Steps 1, 3, and 5. Knowing your numbers and practicing out loud matter more than anything else in this guide.
 
-- **Fewer rounds, not more.** Most roles need two rounds: a hiring manager interview, then one final round. If people keep asking for "one more conversation," the plan was missing something.
-- **Combine where you can.** Two peers can share a 45-minute slot. A half-day loop on one day beats four calls over three weeks.
-- **Put the decision maker in early.** If the director can veto, the director shouldn't be meeting the candidate for the first time at the end.
-- **Book interviewers' time before you need it.** Hold two or three slots a week on their calendars for the life of the search.
+## Step 1: Know your numbers
 
-### Decide on any exercise up front
+The strongest candidates answer with data. "I improved the process" is forgettable. "I cut our approval time from 10 days to 4" gets written down. Start here, before you have an interview on the calendar: pull together a one-page proof sheet of your numbers.
 
-A short work sample can be the best evidence you'll get, or a reason great people drop out. If you use one:
+What to gather depends on your work:
 
-- It's tied to a must-have, and it's the same for every candidate.
-- It takes about an hour, or happens live during the interview. No unpaid weekend projects.
-- Candidates know about it before the first interview, not after the second.
-- Someone has agreed in advance how it will be scored.
+| If you work in | Bring numbers like |
+| --- | --- |
+| Sales or business development | Quota and attainment, revenue, deal size, win rate, new accounts |
+| Project or program management | Budget size, schedule, number of projects, on time and on budget rate, team size |
+| Engineering, design, or technical work | Project size or value, systems built, defects or downtime reduced, time saved |
+| Operations, finance, or HR | Costs saved, cycle time, volume handled, error rate, headcount supported |
+| Leadership | Team size, budget, retention, promotions, business results your team drove |
+| Early career | GPA if strong, projects, internships, team size, anything you built, grew, or improved |
 
-**AI prompt: Build the interview plan**
+For each number, know the before and after, the time frame, and your part in it. Know these cold, because a good interviewer will ask, "How did you measure that?"
 
-```
-Here is my intake summary for a [JOB TITLE] (no confidential names):
-[PASTE MUST-HAVES, NICE-TO-HAVES, AND TEAM]
+Can't find exact figures? Use honest ranges ("about 20%," "more than 50 projects") and be ready to explain how you estimated. Never share confidential numbers from an employer, like unreleased financials. Percentages and ranges usually tell the story without giving anything away.
 
-The interviewers available are:
-[PASTE NAMES OR ROLES]
-
-1. Assign each must-have to one interviewer, and give each interviewer one secondary topic to sell.
-2. Suggest the fewest rounds that still cover everything, with lengths.
-3. Flag any must-have that no one is set up to check, and any interviewer who doesn't need to be in the loop.
-4. If a work sample would help, suggest one that takes under an hour and how to score it.
-```
-
-## Part 2: Prep the candidate
-
-Prepping a candidate isn't coaching them on what to say. It's making sure the interview tests what they can do, not whether they guessed the format. You want the team to meet the real Jordan, at their best.
-
-### The prep call
-
-Schedule 15 to 20 minutes on the phone a day or two before each round. Email the details, but have the conversation live. That's where you hear their nerves and their questions.
-
-**1. The basics.** Date, time, time zone, length, location or video link, who to ask for, parking, dress, and what to bring. Say it on the call and send it in writing.
-
-**Show them the door, literally.** Don't assume GPS gets them there. Send a map pin to the exact entrance, where to park, which door to use, and who will meet them. If the building is hard to find, send a satellite view with the door circled.
-
-**Tell them when to arrive, not just when the interview starts.** If the building is busy, with a security desk, visitor badges, slow elevators, or a packed parking garage, say so: "Plan to get to the lobby 15 minutes early. Check-in at security can take a while in the mornings." A candidate who isn't rushing walks in ready.
-
-**From Brian's desk:** I once supported an office where GPS didn't drop you off in front of the building. Candidates would show up stressed and late before the interview even started. So I sent every candidate a satellite view from Google Maps showing exactly where the office and the door were. It's a small thing, but nobody walked in flustered after that.
-
-**2. Who they'll meet, and what each person cares about.** Not just names and titles:
-
-> "You'll start with Maria. She's going to go deep on the forecast models you've built, so bring a real example: what was broken, what you built, and what changed. Then you'll meet two analysts on the team. They'll get hands-on with Excel and how you explain numbers to people outside finance. Last is the director, who cares most about judgment: how you decide what matters when everything's urgent."
-
-**3. The format.** Is it behavioral ("Tell me about a time...")? Technical? A case or exercise? Video, phone, or in person? Will there be a panel? Candidates who know the format can focus on the content.
-
-**4. Their best stories.** Ask: "Which two or three projects best show what you can do?" Then help them match each story to a must-have. Remind them of a simple structure: what the situation was, what they did ("I," not "we"), and what happened, with a number if they have one.
-
-**5. What you heard in the screen that they should lead with.** "When you told me about rebuilding the forecast and cutting the close by three days, that's exactly what Maria needs. Don't bury it."
-
-**6. What to be ready for.** Be honest about the hard questions: a gap, a short stint, a missing skill. "Maria will probably ask why you're leaving after two years. Your answer is solid; just say it plainly."
-
-**7. Questions to ask them.** Good questions show interest and get them real information. Help them prepare two or three for each person:
-
-- For the hiring manager: "What would make the first six months a success?" "What's the hardest part of this role?"
-- For peers: "What does a normal week look like?" "What's it like working for Maria?"
-- For the director: "Where is the department going in the next two years?"
-
-**8. What matters to them.** Remind them this is their chance to check the things they told you matter: for Jordan, the path to leading people and the travel. "Ask Maria about the analyst hires next year. You should hear it from her, not just me."
-
-**9. Logistics and accommodations.** "Is there anything that would make the interview easier for you?" Ask every candidate the same way, and handle requests through HR.
-
-**10. Your number.** "Call or text me as soon as you're done. I want to hear how it went before I talk to the team."
-
-### What not to do
-
-- Don't share the interview questions or a scoring guide. Prep them on topics and format, not answers.
-- Don't coach them to say things that aren't true, or to hide something the team needs to know.
-- Don't prep one candidate more than another. Everyone in the process gets the same prep call.
-
-### Send a short prep note
-
-After the call, send a one-page note: schedule, people and their focus areas, format, logistics, and your number. Candidates reread it the morning of. Many companies also send a short video or page about the team, the office, or what the work looks like. If yours doesn't, ask the hiring manager to record a two-minute welcome on their phone.
-
-**If your company has a candidate interview guide, send it.** Many companies have a page or PDF on how they interview, what they look for, and what to expect. It's even better than your note alone, because it shows every candidate gets the same information. If your company doesn't have one, that's a project worth suggesting.
-
-**AI prompt: Write a candidate prep note**
+**AI prompt: Build your proof sheet**
 
 ```
-I'm preparing a candidate (first name only) for an interview for a [JOB TITLE].
+Help me build a one-page proof sheet of my results for job interviews.
 
-Interview plan: [PASTE WHO, ROLE, FOCUS AREA, LENGTH, ORDER]
-Logistics: [DATE, TIME, TIME ZONE, LOCATION OR LINK, WHO TO ASK FOR, PARKING, WHAT TO BRING]
-What I heard in the screen that they should lead with: [PASTE]
-What they care about and should ask about: [PASTE]
+Interview me about each job on my resume. Ask about the scale of my work (budget, team size, volume, customers), what improved because of me, and how it was measured. Push me for before-and-after numbers and time frames. If I don't know a number, help me find an honest estimate or another way to show impact.
 
-1. Write a warm, plain one-page prep note to the candidate.
-2. Suggest two or three questions they could ask each interviewer.
-3. Suggest which of their experiences best match each focus area.
-Don't include actual interview questions or how answers are scored.
+Then organize my results in a table: the result, the number, the time frame, and the kind of skill or requirement it proves. If I've included a job description, match each result to its requirements.
+
+Do not invent or round up numbers. Flag anything that sounds confidential so I can generalize it.
+
+Job description (optional, if you have one):
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
 ```
 
-## Part 3: Prep the interviewers
+## Step 2: Build your story bank
 
-Most interviewers get a calendar invite and a resume five minutes before. Then they ask whatever comes to mind, and the debrief turns into a vote on who people liked. Ten minutes of prep fixes most of that.
+Yes, we're still doing behavioral interviews. "Tell me about a time" questions are how most companies evaluate you, and the best answers are stories you've already prepared.
 
-### Send each interviewer a short brief
+You don't need 50 stories. You need 6 to 8 strong ones you can adapt to almost any question. Cover these:
 
-One page, a day ahead:
+- A big win you're proud of, with a result you can measure
+- A time you failed or made a mistake, and what you changed
+- A conflict with a coworker, manager, or client
+- A time you led without being the boss
+- A time you handled change, ambiguity, or a tight deadline
+- A time you improved a process or fixed something broken
+- If you manage people: coaching someone, a hard conversation, and building a team
 
-- **Their focus area,** and two or three suggested questions for it.
-- **What good looks like.** "A strong answer names a model they built, what it replaced, and the result."
-- **What the candidate cares about.** "Jordan wants to lead people and travel less. If it comes up, be honest about both."
-- **What you already know,** so they don't re-ask it: the closing number is handled, work authorization is confirmed.
-- **The scorecard,** and when it's due.
+Use the STAR format: **Situation, Task, Action, Result.** Spend the most time on Action (what *you* did, not the team) and end with a Result. Pull the number from your proof sheet (Step 1). If there isn't one, say what changed. Aim for about two minutes per story.
 
-### Use a simple scorecard
+**AI prompt: Build your story bank**
 
-Rate each must-have the interviewer owns, with evidence:
+```
+Help me build a story bank for behavioral interviews.
 
-| Must-have | Rating (1 to 4) | What they said or did that shows it |
+Interview me one story at a time. For each story category, ask me questions to pull out the details: what happened, what I specifically did, and what the result was. Ask follow-up questions if my answer is vague or missing a result. Then write the story in STAR format (Situation, Task, Action, Result), in my own words, about 2 minutes long when spoken.
+
+Use only the details I give you. Do not invent numbers or results. If a result is missing, ask me for it.
+
+Categories: a big win, a failure, a conflict, leading without authority, handling change, improving a process[, coaching someone, a hard conversation, building a team].
+
+When we're done, make a table of my stories and the kinds of questions each one answers. If I've included a job description, show which story best answers each of its top requirements.
+
+Job description (optional, if you have one):
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+```
+
+## Step 3: Decode the job description
+
+The job description is the closest thing you'll get to the test questions. Most interview questions map back to it. Read it three ways:
+
+- **Must-haves:** the skills and experience they can't compromise on. These usually show up first, show up twice, or come with a number of years.
+- **The real problem:** why this job is open. Growth, a backfill, a new team, or something that's broken. Phrases like "build," "fix," "scale," or "bring structure to" are clues.
+- **Your proof:** for every must-have, one specific example from your experience. Where you don't have one, plan how you'll talk about the closest thing you do have.
+
+Save a copy of the job description as soon as you apply. Postings come down, and you'll want it for every step that follows.
+
+**AI prompt: Decode the job description**
+
+```
+I have an interview for the role below. Act as an experienced recruiter and help me prepare.
+
+1. List the 5 most important requirements, in order of how much they'll matter in the interview.
+2. Tell me what problem this role is most likely being hired to solve, and why you think so.
+3. Predict 10 interview questions this job description is likely to produce.
+4. Compare it to my resume. Show where I'm a strong match, where I'm a partial match, and where I have gaps.
+5. For each gap, suggest an honest way to address it. Do not invent experience I don't have.
+
+Job title: [JOB TITLE]
+Company: [COMPANY]
+
+Job description:
+[PASTE THE FULL JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+```
+
+## Step 4: Research the company and the people
+
+Most candidates skim the company website. The ones who stand out can talk about where the business is going and how this role helps it get there. Spend 30 minutes on the company before you spend any time on the people.
+
+**The company**
+
+- **What it sells and to whom:** its main products or services, customers, and competitors.
+- **What's happening now:** news from the last six months, such as growth, acquisitions, new leaders, big wins, layoffs, or new offices. Public companies post earnings calls and investor presentations, which tell you exactly what leadership is focused on.
+- **What it says it values:** the careers page, mission, and what leaders post on LinkedIn. Compare that with employee reviews on sites like Glassdoor and Indeed, and look for patterns, not single complaints.
+- **Your connection:** why this company, not just this job. If you can't answer that in two sentences, keep researching.
+
+**AI prompt: Company briefing**
+
+```
+I'm interviewing at [COMPANY] for [JOB TITLE]. Act as my research assistant and build a one-page briefing.
+
+If you can search the web, use current sources and list your links. If you can't, tell me what to look up and where.
+
+1. What the company does, who its customers are, and its main competitors
+2. Major news from the last 12 months (growth, acquisitions, leadership changes, layoffs, big projects)
+3. The company's stated priorities and the challenges it's likely facing
+4. How this role probably connects to those priorities
+5. 3 smart, specific things I could mention to show I've done my homework
+6. Anything I should be cautious about or ask about carefully
+
+Job description:
+[PASTE THE JOB DESCRIPTION]
+```
+
+Check anything AI tells you about a company against the source before you mention it in an interview.
+
+**The people**
+
+Every interviewer is listening for something different. If you know who's on your schedule, you can predict what each person will care about. Ask the recruiter for names and titles if they aren't in the invite. That's a normal request.
+
+| Who | What they're really asking | Prepare |
 | --- | --- | --- |
-| Builds forecast models from scratch |  |  |
-| Explains numbers to non-finance people |  |  |
+| Recruiter | Are you a real fit, and will you accept? | Your 60-second story, why this role, salary range, timing |
+| Hiring manager | Can you do the job, and will you make my life easier? | Examples that match the must-haves, how you work, first 90 days |
+| Peer or team member | Will I want to work with you? | Collaboration, conflict, how you handle workload |
+| Senior leader or executive | Do you understand the business, and can you grow? | The big picture, results, judgment, where you want to go |
+| Panel | All of the above, at once | Short answers, eye contact with everyone, not just the person who asked |
 
-Then one overall call: **strong yes, yes, no, or strong no.** No "maybe." A maybe usually means a no the interviewer doesn't want to say.
+Then look each person up on LinkedIn. Note their current role and how long they've been in it, where they worked before, what they've posted or commented on, and anything you have in common (a past employer, a school, a shared connection). If they joined recently, they may be building something. If they've been there 10 years, ask what's kept them.
 
-Ask interviewers to **submit scorecards before the debrief,** without seeing anyone else's. Otherwise the first strong opinion in the room sets everyone else's.
+Most AI tools can't open a LinkedIn link, because LinkedIn requires a login. Copy the text from their profile (headline, About, and Experience) and paste it in instead.
 
-### Every interviewer sells, too
-
-The best candidates are evaluating you. Give each interviewer one thing to share honestly: what the team is building, what a normal week is like, why they stay. Ask them to save 10 minutes for the candidate's questions, and to answer them straight.
-
-### Keep every interview consistent
-
-This is the hiring manager's most important job in the process. Every candidate for the same role should get:
-
-- **The same interviewers,** or people with the same focus areas.
-- **The same core questions** for each must-have, in roughly the same order. Follow-up questions can go wherever the answer leads.
-- **The same length and format.** If one candidate gets an hour, everyone gets an hour.
-- **The same exercise,** with the same instructions and time.
-- **The same scorecard,** filled out before the debrief.
-
-No shortcuts for referrals, internal candidates, or someone the manager already knows. Consistency is what makes candidates comparable, and it's what makes structured interviews predict performance better than conversations. It's also what makes the process fair, and easy to defend if anyone ever asks.
-
-If the team realizes partway through that a question isn't working, change it for everyone going forward, and note which candidates had the old version.
-
-### Make it inclusive for every candidate
-
-The goal is for every candidate to be able to show what they can do. A few habits make a big difference:
-
-- **Offer accommodations to everyone, the same way:** "Is there anything that would make the interview easier for you?" Route requests through HR, and don't share them with interviewers beyond what they need to know.
-- **Make the location work for everyone.** Accessible entrance, parking, elevators, restrooms, and a quiet room if someone needs it. For video, send the link early and offer a test call.
-- **Build a varied interview panel** when you can, so candidates meet people with different backgrounds and roles.
-- **Use names and pronouns the way the candidate gives them.** Practice a name you're unsure of; don't shorten it.
-- **Judge the answer, not the delivery.** An accent, a firm handshake, eye contact, or nerves aren't job requirements. Neither is being good at small talk.
-- **Skip the jargon and the inside jokes.** Explain acronyms and how your company works.
-- **Share the format ahead of time** with every candidate. It helps people who process differently, and it helps everyone.
-- **Watch for "culture fit."** Ask what someone would add to the team, not whether they'd fit in.
-- **Check the results.** Over time, look at who moves forward at each stage. If one group drops off at the same step, find out why.
-
-### What interviewers should never ask
-
-Remind them before every search, not just once a year. Stay away from age, family plans, children, marital status, religion, national origin, health, disability, pregnancy, and salary history. Small talk counts: "Do you have kids?" over coffee is still a question. If a candidate brings something up, don't follow up on it and don't write it down.
-
-**AI prompt: Write interviewer briefs**
+**AI prompt: Read your interviewer**
 
 ```
-I'm running interviews for a [JOB TITLE]. Here's the interview plan:
-[PASTE EACH INTERVIEWER AND THEIR FOCUS AREA]
+I'm interviewing for [JOB TITLE] at [COMPANY]. One of my interviewers is below. Their role in my interview is: [RECRUITER / HIRING MANAGER / PEER / EXECUTIVE / PANEL MEMBER].
 
-Here's what I know about the candidate (first name only, no protected information):
-[PASTE MUST-HAVE EVIDENCE FROM THE SCREEN AND WHAT THEY CARE ABOUT]
+Based on their professional background:
+1. What will this person care about most when evaluating me?
+2. What 5 questions are they most likely to ask, based on their role and background?
+3. What parts of my experience should I emphasize with them?
+4. Suggest 3 thoughtful questions I could ask them specifically.
+5. Is there a natural point of connection I could mention without it feeling forced?
 
-For each interviewer:
-1. Write a one-page brief with their focus area, three job-related behavioral questions, and what a strong answer includes.
-2. Add one thing they should share honestly to sell the role.
-3. Build a scorecard for their must-haves with a 1-to-4 scale and room for evidence.
+Only use what's in their profile. Don't guess about their personal life.
+
+Their LinkedIn profile:
+[PASTE THEIR HEADLINE, ABOUT, AND EXPERIENCE]
+
+The job description:
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
 ```
 
-## Part 4: Interview day
+Keep it professional. Mentioning that you saw their post on a topic you care about is great. Bringing up details that feel like you dug too deep is not.
 
-### Before
+## Step 5: Practice out loud, then find your red flags
 
-- **Confirm the day before,** with the candidate and every interviewer. Check that the link works and the room is booked.
-- **A quick text the morning of:** "Good luck today. You're ready. Call me when you're done."
-- **For in-person interviews,** make sure someone is expecting them at the front desk, knows their name, and has water and a place to wait. First impressions start in the lobby.
-- **Have a backup plan.** If an interviewer cancels, swap in someone with the same focus area, or move them to a call later that day. Don't make the candidate take another day off.
+Reading your answers in your head isn't practice. Saying them out loud is. Most AI apps now have a voice mode, so you can run a full mock interview by talking, just like the real thing.
 
-### The candidate debrief: call them right after
+**How to set it up**
 
-This is the most skipped step in recruiting, and one of the most valuable. Call within an hour, before you hear from the team.
+1. Open your AI app on your phone or computer. I use Claude. ChatGPT, Gemini, and Copilot all have voice modes too.
+2. Start a new chat. Copy the mock interview prompt below, fill in the brackets, and send it as a regular text message. Long prompts work better typed than read out loud.
+3. Turn on voice mode in that same chat. In Claude, tap the voice button next to the message box. In ChatGPT it's the Voice button, and in Gemini it's Gemini Live. The buttons move around as apps update, so look for a sound-wave or microphone icon.
+4. Say "I'm ready" and answer each question out loud, like you would in the room.
+5. When you're done, say "End the interview" and ask for your scorecard.
 
-- "How did it go? What went well?"
-- "Was there anything you wish you'd said differently?"
-- "What did you think of Maria? The team?"
-- "What did you learn that makes you more excited? Anything that gave you pause?"
-- "On a scale of 1 to 10, how interested are you now? What would make it a 10?"
-- "Has anything changed with your other processes or timing?"
+Set up your space like the real interview: sit up, close other tabs, and use the headphones you'll actually use. If it's a video interview, run it with your camera on so you can watch yourself afterward.
 
-Their answers tell you things the team can't: whether they're still in, what worried them, and what you need to address before an offer. If Jordan says "Maria didn't mention the analyst hires," you know exactly what to fix.
-
-If they say something didn't go well, you can share that with the team as context, not as an excuse. "Jordan felt the Excel exercise was rushed" can help the debrief.
-
-### Watch for warning signs
-
-- They're vague when asked how it went, or quick to change the subject.
-- They had concerns but don't want to say what.
-- Their timing suddenly changed, or another process sped up.
-- Someone else in their decision has new questions.
-
-Any of these means it's time for a real conversation, not just the next interview.
-
-**AI prompt: Prep the candidate debrief call**
+**AI prompt: Mock interview**
 
 ```
-My candidate (first name only) just finished interviews for a [JOB TITLE]. Here's what I know about what they want and their concerns:
-[PASTE]
+You are going to run a realistic mock interview with me. I'll answer out loud using voice mode.
 
-Here's what they told me after the interview:
-[PASTE NOTES FROM THE DEBRIEF CALL]
+Your role: [INTERVIEWER NAME AND TITLE], the [RECRUITER / HIRING MANAGER / PEER / EXECUTIVE] for this role.
+Interview type: [PHONE SCREEN / VIDEO / IN-PERSON / PANEL], about [30 / 45 / 60] minutes.
 
-1. Summarize their interest level and any risks.
-2. List what I should share with the hiring team before the debrief.
-3. List what I need to follow up on with the candidate, and suggest how to say it.
+Rules:
+- Stay in character as the interviewer the whole time. Be professional and realistic, not overly nice.
+- Ask one question at a time, then wait for my full answer.
+- Ask follow-up questions when my answer is vague, too long, or missing a result, like a real interviewer would.
+- Mix questions about my background, behavioral questions, and questions specific to this job.
+- Keep your questions short. Don't coach me or give feedback during the interview.
+- When I say "End the interview," step out of character and give me a scorecard:
+  1. Overall impression, and whether you'd move me forward
+  2. My 3 strongest answers and why
+  3. My 3 weakest answers, with a better way to answer each
+  4. Anything I said too often, rambled on, or left out
+  5. Any red flags: anything that would make a real interviewer hesitate
+  6. One thing to fix before the real interview
+
+About the interviewer (from LinkedIn):
+[PASTE THEIR PROFILE TEXT, OR DELETE THIS LINE]
+
+Job description:
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+
+Start when I say "I'm ready."
 ```
 
-## Part 5: Debrief and decide
+**Switch it up for your next round.** Run the same prompt, then send one of these lines before you start:
 
-### Same day, or the next morning
+- **Panel:** "Play a panel of 3 interviewers: [NAMES AND TITLES]. Take turns asking questions, each from your own point of view."
+- **Tough questions:** "Focus on the hard questions: gaps in my resume, why I'm leaving, weaknesses, salary expectations, and anything in my background that doesn't match the job."
+- **Recruiter screen:** "Make this a 20-minute recruiter phone screen. Include questions about my salary range, timing, and why I'm interested in this company."
+- **Pressure test:** "Be a tough interviewer. Push back on my answers and ask me to go deeper."
 
-Book the debrief when you book the interviews: 30 minutes, the same day or first thing the next morning. Memories fade fast, and every day you wait is a day another company can make an offer.
+Do at least two full rounds. The first one is usually rough, and that's the point. Fix what the scorecard tells you, then run it again.
 
-### Run it on evidence
+**Find your red flags**
 
-1. **Scorecards in first.** Everyone submits before the meeting, without seeing anyone else's.
-2. **Go must-have by must-have,** not person by person. The owner of each one shares the evidence first, then others add.
-3. **Ask for what they saw, not how they felt.** "What did Jordan say or do that showed it?" If the answer is "I just got a good vibe," that's not evidence.
-4. **Have the most senior person speak last,** so they don't set everyone else's opinion.
-5. **Share the candidate's side.** What you heard on the debrief call: interest level, concerns, other offers, and timing.
-6. **Decide before you leave.** Yes, no, or one specific thing to check, with an owner and a date.
+Interviewers rarely reject people for one weak answer. They reject them for a red flag: something that makes them worry about how you'll work, how you'll treat people, or whether you're being straight with them. The most common ones I hear:
 
-### Common debrief traps
+- Talking badly about a past employer, manager, or coworker
+- Saying "we" so much the interviewer can't tell what *you* did
+- Answers with no result, or results you can't explain
+- Rambling past three minutes, or not answering the question that was asked
+- Not knowing why you want this job, or anything about the company
+- Vague or defensive answers about gaps, short stints, or why you left
+- Leading with pay, time off, or remote work before showing interest in the work
+- Blaming others when you describe a failure
 
-| You hear | What to ask |
-| --- | --- |
-| "Let's see a few more people first." | "What would someone else need to show that Jordan didn't?" If no one can say, it's not a reason to wait. Waiting to compare often loses the candidate you have. |
-| "Not a culture fit." | "What specifically did you see?" Turn it into a job-related behavior, or drop it. "Culture fit" is where a lot of bias hides. |
-| "They seemed nervous." | "Did it affect how well they answered the must-have questions?" Nerves aren't a job requirement. |
-| "I'd want them to have \[new requirement\]." | "Is that a must-have now? If so, we need to update the intake and tell every candidate." |
-| Two interviewers disagree. | Compare their evidence on the same must-have. If it's still unclear, one targeted follow-up call beats a whole new round. |
+The easiest way to run it: right after your scorecard, paste the prompt below into the same chat, since the AI already has your answers. If you practiced somewhere else, record yourself on your phone, use its transcription, and paste the transcript into a new chat.
 
-### Close the loop with the hiring manager
-
-Send a short summary within the hour: the decision, the evidence for it, any open items, and next steps with dates. If it's a yes, move straight to Part 1 of the Guide to Negotiating Offers, Counteroffers, and Closing Candidates.
-
-**AI prompt: Run the debrief**
+**AI prompt: Red-flag review**
 
 ```
-Here are the interview scorecards for a [JOB TITLE] candidate (first name only):
-[PASTE SCORECARDS]
+Act as a skeptical hiring manager for the role below. Below is a transcript of my practice interview. Review my answers only for red flags: things that would make you hesitate to hire me, even if the rest of the answer was good.
 
-Here are the must-haves from the intake:
-[PASTE]
+Look for:
+- Negativity about past employers, managers, or coworkers
+- Too much "we" and not enough "I"
+- Claims without results, or results that sound exaggerated
+- Rambling, or not answering the question asked
+- Weak or unclear reasons for wanting this job or leaving my last one
+- Defensive, vague, or inconsistent answers about gaps or job changes
+- Anything that contradicts my resume
+- Filler words, hedging, or low-confidence language
 
-Here's what the candidate told me after the interview:
-[PASTE INTEREST, CONCERNS, TIMING]
+For each red flag, quote what I said, explain how an interviewer would hear it, and rewrite it the way a strong candidate would say it, using only my real experience. Then rank the red flags from most to least damaging.
 
-1. Summarize the evidence for each must-have, and where interviewers disagree.
-2. Flag any feedback that isn't job-related or isn't backed by evidence.
-3. List open questions and the fastest way to answer each one.
-4. Draft a short decision summary for the hiring manager.
+Job description:
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
+
+Transcript:
+[PASTE THE TRANSCRIPT]
 ```
 
-## Part 6: Feedback and momentum
+The questions you dread most are the ones to practice most. Ask AI to grill you on them until your answer is short, honest, and calm.
 
-### Speed is a skill
+## If your interview is with AI
 
-Candidates notice every quiet day. In a Robert Half survey, the most frustrating part of a job search for [57%](https://www.roberthalf.com/blog/evaluating-job-candidates/are-you-taking-too-long-to-hire) of people was a "long wait after the interview to find out if I advanced to the next step/got the job."
+More and more first-round interviews are run by AI. In a [2026 Greenhouse survey](https://www.greenhouse.com/blog/2026-candidate-ai-interview-report), 63% of US job seekers said they'd already had one. They usually come in three forms:
 
-Set these with the hiring manager at the intake, and hold to them:
+- **AI interviewer:** a voice or chat agent asks questions, sometimes with follow-ups, and summarizes or scores your answers.
+- **One-way video:** you record answers to questions on screen, usually with a time limit. AI, a person, or both review them.
+- **AI-scored assessment:** written answers, work samples, or scenario questions evaluated by software.
 
-| Step | Target |
-| --- | --- |
-| Scorecards submitted | Same day as the interview |
-| Debrief | Same day or next morning |
-| Candidate hears the decision | Within 48 hours of the interview |
-| Next round scheduled | Within a week |
+**Before it starts**
 
-If something slows down, tell the candidate before they have to ask: "The director is traveling, so the decision will be Thursday instead of Tuesday. You're still very much in this."
+- **Ask the recruiter how it works.** Is AI scoring your answers, or is a person reviewing the recording? How long is it? Can you retake answers? Is there a practice round? These are fair questions.
+- **Know your rights.** Some places require employers to tell you when AI evaluates you. Illinois, for example, requires notice and consent before AI analyzes a video interview. If you need an accommodation or prefer to speak with a person, ask. The worst they can say is no.
+- **Do the practice round** if there is one. Test your camera, microphone, and lighting there, not on the real thing.
 
-### Moving forward
+**During it**
 
-Call, don't email. Tell them what the team liked, specifically, and what's next. This is also the time to start pre-closing: "Maria was really impressed with the forecast rebuild. Before we talk next steps, has anything changed for you?"
+- **Treat it like a real interview,** because it is. Dress the part, sit somewhere quiet, and look at the camera, not at yourself.
+- **Answer the exact question, directly.** Open with your answer, then give your example. AI evaluators often look for whether you addressed what was asked and covered the skills in the job description.
+- **Use the job's language naturally.** If the role calls for "stakeholder management," say it when it's true. Don't stuff in keywords.
+- **Be structured and specific.** STAR stories and real numbers do even better here, because there's no human to fill in the gaps.
+- **Watch the clock.** If you have two minutes, aim for 90 seconds so you don't get cut off before your result.
+- **Speak clearly.** Many tools work from a transcript, so mumbling or talking over a noisy background can hurt you.
+- **Don't try to game it,** and don't use another AI tool to answer for you. Many platforms flag reading from a screen and copied answers, and you'll still have to do the job in a human interview later.
 
-### Not moving forward
+**After it**
 
-Every candidate who interviewed deserves a real answer from a person, and fast.
+- Send a short note to the recruiter thanking them and confirming your interest. A person still makes the final decision.
+- If you don't hear back within the time they gave you, follow up once. In the same survey, about half of the job seekers who completed an AI interview said they hadn't received an outcome.
 
-- **After a final round, call.** After an earlier round, a personal email is fine.
-- **Be kind, clear, and brief.** "I'm sorry, the team decided to move forward with another candidate."
-- **Share one or two pieces of job-related feedback if you can,** and check with HR on what your company allows. "The team was looking for more hands-on experience with the planning system" helps. "Not a fit" doesn't.
-- **Keep the door open,** if you mean it. Ask if you can keep in touch about future roles, and note what you'd reach out about.
-- **Never ghost.** Not after a screen, and especially not after they took a day off for your interviews.
-
-### Keep the silver medalist close
-
-Your runner-up is often your next hire, either because the first choice says no or because another role opens. Tell them honestly where they stand, ask if you can stay in touch, and actually check in.
-
-**AI prompt: Write candidate feedback**
+**AI prompt: Practice a one-way or AI interview**
 
 ```
-I need to tell a candidate (first name only) the outcome of their interviews for a [JOB TITLE].
+Simulate an automated first-round interview for the role below. Act like an AI interviewing platform, not a friendly person.
 
-Outcome: [MOVING FORWARD / NOT MOVING FORWARD / RUNNER-UP]
-What the team liked: [PASTE]
-Job-related reasons, if not moving forward: [PASTE]
-What I'd like to keep in touch about: [PASTE]
+Rules:
+- Ask one question at a time and say how long I have to answer: [60 / 90 / 120] seconds.
+- No small talk and no reactions to my answers. Just move to the next question.
+- Ask 6 questions: 1 about my background, 3 behavioral, and 2 specific to the job description.
+- After the last question, score each answer from 1 to 5 on: answered the question directly, relevance to the job description, a clear example, a measurable result, and staying within time.
+- Then tell me which answers would most likely get me screened out, and how to fix them.
 
-1. Write talking points for a short phone call.
-2. Write a short follow-up email in a warm, plain voice.
-3. Keep the feedback specific and job-related, and leave out anything about protected characteristics.
+Job description:
+[PASTE THE JOB DESCRIPTION]
+
+My resume:
+[PASTE YOUR RESUME]
 ```
 
-## Ground rules
+Run this in voice mode with a timer on your phone, so you get used to answering against the clock with no one nodding along.
 
-- **Same process for everyone.** Same prep call, same questions for each must-have, same scorecard. It's fairer, and it predicts better.
-- **Job-related questions only.** No questions about age, family, religion, national origin, health, disability, pregnancy, or salary history, including over lunch or small talk.
-- **Prep on topics, not answers.** Never share the actual questions or how they're scored.
-- **Write evidence, not opinions.** Scorecards can be requested in a legal dispute. Write what you'd be comfortable having read aloud.
-- **Offer accommodations the same way to everyone,** and route requests through HR.
-- **Tell candidates about AI and recording.** If any part of the interview uses AI or is recorded, tell them in advance and follow your company's rules and local law.
-- **This isn't legal advice.** Interview rules vary by state and country. Check with HR.
+## Step 6: Ask questions that make them want you
+
+Your questions are part of the interview. They show three things no answer can: that you did your homework, that you're already thinking about doing the job well, and that you care about the people you'd work with. "No, I think you covered everything" tells them none of that.
+
+Bring 2 or 3 questions for each person you meet, and make at least one of them something only you could ask, because it comes from your research.
+
+**Show you know the business**
+
+- "I saw [RECENT NEWS: an acquisition, a new office, a big project]. How is that changing priorities for this team?"
+- "What are the company's biggest goals for the next year, and where does this role fit in?"
+- "What do customers or clients say sets you apart from [COMPETITOR]?"
+
+**Get to know the person: why they're there**
+
+People love talking about their own path, and their answers are the most honest look at the culture you'll get.
+
+- "What brought you to [COMPANY], and what's kept you here?"
+- "I noticed you came from [PAST COMPANY OR ROLE]. What's been most different here?"
+- "What's a project here you're proud of?"
+- "What surprised you most after you joined?"
+
+**Understand what success looks like**
+
+- "What would make you say, a year from now, that hiring me was a great decision?"
+- "What's the hardest part of this job that isn't in the job description?"
+- "What numbers or results will this role be measured on?"
+- "Why is this role open? What did the last person do well, and what would you want done differently?"
+
+**Learn how the team works**
+
+- "How does the team handle disagreements or competing priorities?"
+- "How do you like to give feedback, and how often?" (for the hiring manager)
+- "Tell me about someone who's grown or been promoted on this team. What did they do well?"
+
+**Close strong**
+
+- "Is there anything in my background that gives you pause?" It takes nerve, but it gives you one more chance to answer a concern before you leave.
+- "What are the next steps, and when should I expect to hear back?"
+
+**Match the question to the person.** Ask recruiters about the process, timeline, and team. Ask hiring managers about success, challenges, and how they lead. Ask peers what a normal week looks like. Ask executives about strategy and where the business is going. Save pay, benefits, and remote work for the recruiter unless someone else brings them up.
+
+**Listen for their red flags, too.** You're interviewing them. Pay attention if nobody can explain what success looks like, if several people describe the role differently, if they talk badly about the last person in the job, if no one seems to stay long, or if they pressure you to decide on the spot.
+
+**AI prompt: Questions only you could ask**
+
+```
+I'm interviewing for [JOB TITLE] at [COMPANY]. Help me prepare questions for each person I'm meeting.
+
+For each interviewer below, write 4 questions:
+- 1 about the company's direction, using the research I've included
+- 1 about why they joined or what's kept them there, based on their background
+- 1 about what success looks like in this role from their point of view
+- 1 about the team or how they work
+
+Make every question specific. Nothing I could answer from the company website, and nothing generic like "What's the culture like?" For each question, tell me in one sentence what a great answer sounds like and what a concerning answer sounds like.
+
+Interviewers (name, title, and LinkedIn profile text):
+[PASTE FOR EACH PERSON]
+
+What I learned about the company:
+[PASTE YOUR NOTES OR THE COMPANY BRIEFING]
+
+Job description:
+[PASTE THE JOB DESCRIPTION]
+```
+
+## Step 7: Day-of checklist
+
+**Every interview**
+
+- [ ] Reread the job description, your proof sheet, your company notes, and your top 3 stories
+- [ ] Have a copy of the resume you applied with, the names of everyone you're meeting, and your questions
+- [ ] Practice your answer to "Tell me about yourself" out loud one more time (about 60 to 90 seconds)
+- [ ] Know your salary range and the lowest number you'd accept
+
+**Video interview**
+
+- [ ] Test the link, camera, and microphone 15 minutes early
+- [ ] Set up good lighting in front of you, not behind you
+- [ ] Put your camera at eye level and close other apps and notifications
+- [ ] Have your phone nearby and the recruiter's number ready in case the connection drops
+
+**In person**
+
+- [ ] Plan your route and parking, and aim to arrive 10 to 15 minutes early
+- [ ] Bring printed copies of your resume and a notepad
+- [ ] Be kind to everyone you meet, from the front desk on. People talk.
+
+One mindset reminder: you're not just being evaluated. You're evaluating them, too. The goal isn't to be perfect. It's to be prepared, real, and present.
+
+## Step 8: Follow up
+
+Send a short thank-you email to each person you met, within 24 hours. Keep it to 3 or 4 sentences: thank them, mention one specific thing you talked about, and restate why you're interested. If you didn't get their emails, send one note to the recruiter and ask them to pass it along.
+
+Right after the interview, while it's fresh, write down the questions you were asked and how you think you did. That's your prep for the next round.
+
+**AI prompt: Thank-you note**
+
+```
+Write a short thank-you email (under 120 words) to [NAME AND TITLE] after my interview for [JOB TITLE] at [COMPANY].
+
+What we talked about: [ONE OR TWO SPECIFIC TOPICS FROM THE CONVERSATION]
+Why I'm excited about the role: [YOUR REASON]
+
+Keep it warm, professional, and specific. No clichés like "I'm the perfect fit." Write it in a natural voice that sounds like me, not like AI.
+```
+
+Always reread and personalize it before you send it.
+
+## Ground rules for using AI
+
+AI is a great practice partner. It's not a replacement for you.
+
+- **Prep with it, don't interview with it.** Don't use AI during a live interview unless the employer says you can. Many companies treat it as cheating, and interviewers can usually tell.
+- **Never let it invent experience.** Every story, number, and skill you share has to be true. If AI adds something you didn't do, delete it.
+- **Protect your information.** Remove your phone number and home address from your resume before you paste it in. Don't paste confidential information from your current or past employer.
+- **Sound like yourself.** Use AI to organize your thoughts, then say it in your own words. Memorized, polished answers sound rehearsed.
+- **Double-check the facts.** AI can be wrong about a company, a person, or a role. Verify anything you plan to say out loud.

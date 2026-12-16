@@ -14,7 +14,7 @@ Thanks for taking a look. These guides for recruiters aren't public yet, so plea
 1. [The Offer Letter Intake Meeting Guide](/guides/intake-meeting/): get aligned with the hiring manager before you source.
 2. [The Offer Letter Sourcing Guide](/guides/sourcing/): find the people who do the work, not just the ones applying.
 3. [The Offer Letter Screening Guide](/guides/screening/): know your candidate as well as you know the hiring manager.
-4. [The Offer Letter Interview Guide](/guides/interview/): prep candidates and hiring teams, and run consistent, inclusive interviews.
+4. [The Offer Letter Interview Guide](/guides/recruiter-interview/): prep candidates and hiring teams, and run consistent, inclusive interviews.
 5. [The Offer Letter Guide to Negotiating Offers, Counteroffers, and Closing Candidates](/guides/negotiating-closing/): make the offer, handle the counteroffer, and close to day one.
 6. [The Offer Letter Recruiting Metrics Guide](/guides/recruiting-metrics/): measure what matters beyond time to fill.
 7. [The Offer Letter AI Recruiting Guide](/guides/ai-recruiting/): build small AI tools that take the busywork off your plate.
