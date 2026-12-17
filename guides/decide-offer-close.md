@@ -37,6 +37,8 @@ Every part has an AI prompt you can copy into Claude, ChatGPT, Gemini, or Micros
 
 **Download:** [Decide, Offer, and Close Checklist (fillable PDF)](/assets/downloads/offer-letter-decide-offer-close-checklist.pdf). A manager’s checklist from the final interview through day one, with spaces for what you know about the candidate before you make the offer.
 
+**Download:** [Sample Offer Letter Template (PDF)](/assets/downloads/offer-letter-sample-offer-letter.pdf). A sample letter with base pay, bonus, commission, sign-on, equity, benefits, time off, conditions, and signatures, plus a before-you-send checklist of what changes by state. Have HR or an employment attorney review it before you use it.
+
 ## Part 1: Why the finish line is where hires are lost
 
 The numbers are blunt. Gartner found that [only 48% of candidates accepted their most recent job offer in late 2025, down from 85% two years earlier](https://www.gartner.com/en/newsroom/press-releases/2026-06-18-gartner-hr-research-finds-48-percent-of-candidates-accepted-job-offers). And a yes isn’t the end. In an earlier Gartner survey, [35% of candidates backed out after accepting a job offer](https://www.gartner.com/en/newsroom/press-releases/2025-06-16-gartner-hr-research-finds-44-percent-of-prospective-candidates-received-multiple-job-offers-in-1q250).
@@ -292,6 +294,8 @@ Give them a few business days to decide, and say when you’ll check in. No expl
 ### Put it in writing, clearly
 
 The written offer should match exactly what was said on the call: pay, bonus, start date, title, location and flexibility, benefits start date, and any conditions, like a background check. A mismatch between the call and the letter is a trust problem on day one.
+
+If your company doesn’t have a standard offer letter, start with the [Sample Offer Letter Template](/assets/downloads/offer-letter-sample-offer-letter.pdf). It covers every part of the offer from the table above, and its checklist flags what to confirm for your state, like required pay notices, sick leave, at-will language, and non-competes. It’s a sample, not legal advice, so have HR or an employment attorney review it before you use it.
 
 **For Dana:** her posted range in Chicago is $72,000 to $86,000 plus a 10% bonus target. Her finalist, Jordan, has strong renewal experience, which is the top must-have. Jordan’s expectation is around $82,000, which fits the range and lines up with two current team members at the same level. Jordan’s current company pays its annual bonus in the first week of March. Dana offers $82,000 with a start date of Monday, March 22, so Jordan collects that bonus and gives two weeks’ notice after. That’s three weeks later than Dana’s March 1 target, and worth it.
 

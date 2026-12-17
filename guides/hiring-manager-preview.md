@@ -30,5 +30,6 @@ The series follows one example from start to finish: Dana, a Director of Custome
 - [Interview Kit](/assets/downloads/offer-letter-interview-kit.pdf) (fillable PDF)
 - [Why Here Worksheet](/assets/downloads/offer-letter-why-here-worksheet.pdf) (fillable PDF)
 - [Decide, Offer, and Close Checklist](/assets/downloads/offer-letter-decide-offer-close-checklist.pdf) (fillable PDF)
+- [Sample Offer Letter Template](/assets/downloads/offer-letter-sample-offer-letter.pdf) (PDF)
 
 Send feedback to [brian@brianpiotrowski.com](mailto:brian@brianpiotrowski.com).
