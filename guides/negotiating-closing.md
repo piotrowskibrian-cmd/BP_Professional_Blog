@@ -249,6 +249,7 @@ You're not scripting their decision. You're reminding them of their own reasons,
 
 Thank them, mean it, and keep the door open: "I'm glad you made the choice that's right for you. If things change, I'd love to hear from you." Note what happened in your tracker. Many people who accept counteroffers come back to the market later, and they remember who treated them well.
 
+**From Brian's desk:** Back in my staffing days, I was recruiting a Senior Mechanical Engineer who was ready to leave for the right reasons. Our offer came in higher than he expected. When he resigned, his company countered with even more, close to a 40% raise. That's hard to say no to. But we had prepped him the way this guide describes, and I'd shared articles with him on why counteroffers usually don't fix the reasons people leave. So he started asking his own questions: Why didn't this come sooner? Why are you only willing to do this now that I'm leaving? They told him he was too valuable to lose. He told them he'd made up his mind, and he left. He stayed at his new company for eight years.
 
 **AI prompt: Prepare for the counteroffer**
 
