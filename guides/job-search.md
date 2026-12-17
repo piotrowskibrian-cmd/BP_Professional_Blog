@@ -10,8 +10,6 @@ companion_title: Networking Guide
 image: /assets/images/share/job-search.jpg
 ---
 
-## Start here
-
 Here's a hard truth from someone who's been on the hiring side for more than 15 years: clicking "Apply" is one of the least effective ways to get a job.
 
 [Glassdoor](https://api.glassdoor.com/blog/50-hr-recruiting-stats-make-think/) has reported that the average corporate job opening attracts about **250 resumes. Four to six of those people get an interview, and one gets the offer.** More recent data tells the same story. In [Ashby's analysis](https://www.ashbyhq.com/talent-trends-report/reports/referrals) of applications from 2021 to 2024, people who simply applied got an interview about **3%** of the time. Referred candidates got one about **40%** of the time.

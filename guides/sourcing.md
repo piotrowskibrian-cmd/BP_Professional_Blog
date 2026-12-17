@@ -11,8 +11,6 @@ companion_url: /guides/intake-meeting/
 companion_title: Intake Meeting Guide
 ---
 
-## Start here
-
 The best candidates for hard roles aren't applying. In the 2026 State of the CIO survey, cybersecurity tied with AI as the hardest tech skill to hire for ([CIO](https://www.cio.com/article/4184685/the-11-hardest-it-roles-to-fill-in-2026-and-whats-changed.html)). The strongest security engineers already have jobs, and they get recruiter messages every week. If you wait for applicants, you're choosing from the few who happen to be looking.
 
 Sourcing means finding the people who do the work, then giving them a reason to talk. Most recruiters stop at a LinkedIn search. This guide goes further: it starts from the work itself, the code, research, competitions, and credentials that name the people behind them, and works back to the person.

@@ -11,8 +11,6 @@ companion_url: /guides/working-with-your-recruiter/
 companion_title: "Working With Your Recruiter Guide"
 ---
 
-## Start here
-
 The job posting is usually the first thing a candidate learns about your team. For many good people, it's also the last, because they read three lines of duties and a wall of requirements and move on.
 
 This guide is the second in The Offer Letter series for hiring managers. It turns the hiring plan from the Before You Hire Guide into something the right people want to read.

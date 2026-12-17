@@ -11,8 +11,6 @@ companion_url: /guides/sourcing/
 companion_title: Sourcing Guide
 ---
 
-## Start here
-
 Imagine a software engineer who became a recruiter. They wouldn't spend their week copying profiles into spreadsheets, rewriting the same message, or chasing down who's waiting on an update. They'd run recruiting like a product: map the workflow, measure it, and build small tools that take the repetitive work off their plate.
 
 But they'd also know exactly where the tools stop. **Agents do the legwork. You make the calls and the contact.** Research, drafting, math, and reminders can be automated. Judgment, relationships, and decisions about people can't, and shouldn't be.

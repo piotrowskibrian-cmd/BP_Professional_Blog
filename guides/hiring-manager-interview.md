@@ -11,8 +11,6 @@ companion_url: /guides/selling-the-role/
 companion_title: "Selling the Role Guide"
 ---
 
-## Start here
-
 Most hiring managers were never taught to interview. They ask the questions they were asked, go with their gut, and decide in the first ten minutes. Then they're surprised when a great interviewer turns out to be a poor hire.
 
 The research is clear on what works. A major 2022 review of hiring methods found that [structured interviews emerged as the predictor with the highest mean validity](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/A20984B138319E3D432E643978BF026D/S175494262300024Xa.pdf/revisiting-the-design-of-selection-systems-in-light-of-new-findings-regarding-the-validity-of-widely-used-predictors.pdf), better than any other method studied. "Structured" means three things:

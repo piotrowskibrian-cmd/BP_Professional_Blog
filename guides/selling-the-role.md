@@ -11,8 +11,6 @@ companion_url: /guides/decide-offer-close/
 companion_title: "Decide, Offer, and Close Guide"
 ---
 
-## Start here
-
 Here's the hard truth about hiring good people: **the best candidates already have a job, and it's probably a lot like yours.**
 
 They're doing similar work, at a similar company, with a similar title, for similar pay. Their benefits look like yours. Their company's website says the same things about culture and growth that yours does. So why would they go through the risk of leaving a place they know for a place they don't?

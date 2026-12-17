@@ -11,8 +11,6 @@ companion_url: /guides/job-description/
 companion_title: "Job Description Guide"
 ---
 
-## Start here
-
 Most hiring problems start before the job is ever posted. The requirements are copied from the last job description, nobody agreed on what success looks like, the pay range is a guess, and the interview team is decided the week of the first interview. Then the search drags, and the hire doesn't work out.
 
 The cost of getting it wrong is real. SHRM reported that [supervisors spend, on average, 17 percent of their time managing poorly performing employees](https://www.shrm.org/topics-tools/news/talent-acquisition/morale-productivity-suffer-bad-hires). An hour of thinking before you hire saves months after.

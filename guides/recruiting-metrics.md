@@ -11,8 +11,6 @@ companion_url: /guides/sourcing/
 companion_title: Sourcing Guide
 ---
 
-## Start here
-
 Time to fill and source of hire are the two numbers almost every recruiting team reports. They're useful, but they only answer "How fast?" and "From where?" They don't answer the question your leaders actually care about: **did we hire the right people, and are they working out?**
 
 A search can close in 25 days with a hire who leaves in six months. Another can take 60 days because the hiring manager changed the requirements twice and three people sat for a week waiting on feedback. Time to fill reports both the same way, as one number, and tells you nothing about why.

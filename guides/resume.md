@@ -10,8 +10,6 @@ companion_title: Interview Guide
 image: /assets/images/share/resume.jpg
 ---
 
-## Start here
-
 Your resume isn't meant to get you the job. It's meant to get you the interview. Recruiters often decide in under 30 seconds whether to keep reading, so your resume has to make your value obvious fast.
 
 This guide is the resume advice I give Candidate Spotlight guests and anyone who asks. Each step has an AI prompt you can copy, fill in, and paste into Claude, ChatGPT, Gemini, or whatever tool you use. Anywhere you see **[BRACKETS]** in a prompt, replace it with your own information.

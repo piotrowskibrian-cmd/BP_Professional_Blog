@@ -11,8 +11,6 @@ companion_url: /guides/screening/
 companion_title: Screening Guide
 ---
 
-## Start here
-
 You can do everything right for six weeks and still lose the candidate in the last six days. The offer is where most of the work in a search either pays off or disappears.
 
 Right now, more offers are being turned down than ever. Gartner found that [just 48% of candidates accepted their most recent job offer in late 2025, down from 54% a year earlier and 85% in late 2023](https://www.gartner.com/en/newsroom/press-releases/2026-06-18-gartner-hr-research-finds-48-percent-of-candidates-accepted-job-offers). And even a yes isn't final: in an earlier Gartner survey, [35% of candidates backed out after accepting a job offer](https://www.hrdive.com/news/fewer-job-candidates-report-receiving-multiple-offers/751154/).

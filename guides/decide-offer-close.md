@@ -11,8 +11,6 @@ companion_url: /guides/before-you-hire/
 companion_title: "Before You Hire Guide"
 ---
 
-## Start here
-
 You found the person. **Now you have to decide, make the offer, and get a yes, and this is where most hiring managers lose people they already won.**
 
 By the end of a good process, the candidate has met your team, liked what they heard, and started picturing themselves in the job. Then the debrief gets pushed a week. The offer sits with HR. Nobody calls. Their current company finds out and makes a counteroffer. Another company moves faster. A hire you earned over five weeks gets lost in five days.

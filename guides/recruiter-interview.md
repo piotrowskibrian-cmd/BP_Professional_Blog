@@ -11,8 +11,6 @@ companion_url: /guides/screening/
 companion_title: Screening Guide
 ---
 
-## Start here
-
 Most recruiters schedule interviews. Great recruiters prepare both sides for them.
 
 A prepared candidate shows you what they can really do, not how well they handle surprises. Prepared interviewers each check something different, so the team decides on evidence instead of gut feel. And a recruiter who runs the process, not just the calendar, keeps a good candidate from walking away halfway through.

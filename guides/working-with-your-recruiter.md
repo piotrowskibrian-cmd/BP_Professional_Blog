@@ -11,8 +11,6 @@ companion_url: /guides/reading-resumes/
 companion_title: "Hiring Manager Guide: How to Read a Resume"
 ---
 
-## Start here
-
 The single biggest factor in how fast and how well you hire isn't the job board, the market, or the pay. It's the partnership between you and your recruiter.
 
 That's not just a recruiter saying it. Bersin by Deloitte's research found that [the recruiter-hiring manager relationship is four times more influential than 14 other drivers](https://hrexecutive.com/forging-new-path/) of recruiting performance. And when searches stall, the most common reason is simple: SHRM reports that the most common impasse is when [candidates' resumes sit untouched for days or weeks in a hiring manager's inbox](https://shrm.org/topics-tools/news/hr-magazine/hiring-taking-long-and-hr-can).

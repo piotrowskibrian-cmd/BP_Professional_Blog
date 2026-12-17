@@ -10,8 +10,6 @@ companion_title: Job Search Guide
 image: /assets/images/share/networking.jpg
 ---
 
-## Start here
-
 The best jobs rarely go to the best applicant. They go to the best candidate someone already knows about.
 
 The numbers back it up. In [Ashby's analysis](https://www.ashbyhq.com/talent-trends-report/reports/referrals) of applications from 2021 to 2024, referred candidates got an interview about **40% of the time. Candidates who simply applied got one about 3% of the time.** Referrals were only about 1% of applications, but they're the most efficient way into a company.

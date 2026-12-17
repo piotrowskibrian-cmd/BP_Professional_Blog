@@ -9,8 +9,6 @@ companion_title: Job Search Guide
 image: /assets/images/share/career-pivot.jpg
 ---
 
-## Start here
-
 If you're out of work right now, you're not alone, and it's not just you. About 1.9 million people in the U.S. have been looking for six months or longer. Employers had 7.7 million open jobs in October, but hiring has stalled, and the jobs that are open are concentrated in a few industries.
 
 That last part is the opening. Health care, manufacturing, construction, and engineering and architecture firms are still adding jobs. Many of the skills those employers need are ones you already have. They just go by a different name.

@@ -10,8 +10,6 @@ companion_title: Networking Guide
 image: /assets/images/share/linkedin.jpg
 ---
 
-## Start here
-
 I've recruited for more than 15 years. I've looked at thousands of LinkedIn profiles, and I can usually tell in about 10 seconds whether I'm going to reach out. So I figured my own profile was in good shape.
 
 Then I downloaded my LinkedIn data, gave it to Claude, and asked for an honest audit. My profile scored well in a few places and badly in others. My best career story was split across two company names, so 12 years of promotions looked like a job change. One of my roles was nothing but buzzwords. And the things that make me different, my podcast and my writing, weren't anywhere on it.

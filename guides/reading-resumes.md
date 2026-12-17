@@ -11,8 +11,6 @@ companion_url: /guides/hiring-manager-interview/
 companion_title: "Interviewing Guide for Hiring Managers"
 ---
 
-## Start here
-
 Here's something I've learned in more than 15 years of recruiting: most people are not professional resume writers. They're engineers, project managers, accountants, and operators. They're great at their jobs and average at describing them on a page.
 
 That means the resume in front of you is a rough sketch of a person, not a full picture. Some of your best future hires will send you a resume that undersells them. Some of your worst will send you one that's perfectly polished, now more than ever, since anyone can have AI write a clean resume in five minutes.

@@ -10,8 +10,6 @@ companion_title: Resume Prep Guide
 image: /assets/images/share/interview.jpg
 ---
 
-## Start here
-
 The candidates who get offers aren't always the most qualified. They're the most prepared. This guide is the prep I'd walk you through if we sat down together before your next interview.
 
 It's the same playbook I share with Candidate Spotlight guests, and it works whether you have an interview on the calendar or are just getting ready for one. Each step has an AI prompt you can copy, fill in, and paste into Claude, ChatGPT, Gemini, or whatever tool you already use. The big one is Step 5: you'll turn on voice mode and let AI run a realistic mock interview, out loud, with the actual job description and the people you'll be meeting. Then you'll have it catch your red flags before a real interviewer does.

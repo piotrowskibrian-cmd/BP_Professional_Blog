@@ -11,8 +11,6 @@ companion_url: /guides/sourcing/
 companion_title: Sourcing Guide
 ---
 
-## Start here
-
 Most searches don't go wrong in sourcing or interviewing. They go wrong when the recruiter and the hiring manager aren't aligned on the skills, the qualifications, and what candidates truly need to have. That usually starts in the first 30 minutes, when they agree on a job description neither of them really examined. The old posting gets dusted off, "10+ years of experience" stays in because it was there last time, and three months later everyone is wondering why the right person hasn't shown up.
 
 A good intake meeting isn't a form you fill in. It's a conversation where you learn what the manager actually needs, question the requirements that don't hold up, and work out why someone who already does this work somewhere else would want to do it here instead. Everything after it, from sourcing to the offer, runs on what you learn.

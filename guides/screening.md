@@ -11,8 +11,6 @@ companion_url: /guides/intake-meeting/
 companion_title: Intake Meeting Guide
 ---
 
-## Start here
-
 Most recruiters treat the screen as a filter: confirm the skills, ask the salary, check the notice period, move on. The best recruiters treat it as the most important conversation in the whole hire. It's where you learn who this person is and what it will take for them to say yes.
 
 Think about the best recruiter you've ever worked with. They knew the hiring manager inside and out. But they also knew the candidate: why they were looking, what they wanted more of and less of, that their spouse had to be part of the decision, that they were done with travel (or wanted more of it), that they wanted to build a team, that they wanted experience with a system they'd never touched. They knew the number it would take to close, and they knew it was rarely only about the number. And they made sure the hiring manager knew all of it too, so every interview sold the job to that specific person.
