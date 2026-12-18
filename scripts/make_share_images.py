@@ -43,6 +43,7 @@ G=[('job-search','Job Search Guide','Find the right openings, use AI the smart w
    ('linkedin','LinkedIn Guide','Audit and fix your profile with AI, using your own LinkedIn data.'),
    ('resume','Resume Prep Guide','Turn a list of duties into results that get the interview.'),
    ('interview','Interview Guide','Research, know your numbers, and practice out loud with AI.'),
-   ('career-pivot','Career Pivot Guide','Find the skills that travel and the roles that are hiring, with a free tool.')]
+   ('career-pivot','Career Pivot Guide','Find the skills that travel and the roles that are hiring, with a free tool.'),
+   ('ats','ATS Guide','Separate the myths from the facts and get your resume found.')]
 for slug,t,s in G: card(f'out/{slug}.jpg',E,t,s,f'brianpiotrowski.com/guides/{slug}')
 print('ok')

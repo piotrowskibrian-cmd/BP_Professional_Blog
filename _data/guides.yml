@@ -22,6 +22,10 @@
       url: /guides/resume/
       summary: Build a resume that gets the interview, from results-driven bullets to tailoring, red flags, and LinkedIn.
       prompts: 6
+    - title: ATS Guide
+      url: /guides/ats/
+      summary: Separate the ATS myths from the facts, build a resume the system reads correctly, and tailor 3 to 5 points so recruiters find you.
+      prompts: 1
     - title: Interview Guide
       url: /guides/interview/
       summary: Research the company and the people, know your numbers, and rehearse out loud with an AI interviewer.
