@@ -26,6 +26,14 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('.listen a');
     if (a) { track('podcast_platform_click', { platform: a.textContent.trim(), page_path: location.pathname }); }
+    var l = e.target.closest && e.target.closest('a[href]');
+    if (!l) return;
+    var href = l.getAttribute('href') || '';
+    if (href.indexOf('/assets/downloads/') !== -1) {
+      track('guide_download', { file_name: href.split('/').pop(), page_path: location.pathname });
+    } else if (href.indexOf('docs.google.com/forms') !== -1 || href.indexOf('forms.gle') !== -1) {
+      track('sticker_form_click', { page_path: location.pathname });
+    }
   });
   document.addEventListener('play', function (e) {
     var el = e.target;
