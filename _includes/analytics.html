@@ -33,6 +33,10 @@
       track('guide_download', { file_name: href.split('/').pop(), page_path: location.pathname });
     } else if (href.indexOf('docs.google.com/forms') !== -1 || href.indexOf('forms.gle') !== -1) {
       track('sticker_form_click', { page_path: location.pathname });
+    } else if (href.indexOf('mailto:') === 0) {
+      track('email_click', { page_path: location.pathname });
+    } else if (href.indexOf('linkedin.com/in/') !== -1) {
+      track('linkedin_click', { page_path: location.pathname });
     }
   });
   document.addEventListener('play', function (e) {
